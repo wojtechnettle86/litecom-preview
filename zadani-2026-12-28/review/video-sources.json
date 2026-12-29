@@ -1,0 +1,38 @@
+[
+  {
+    "id": "01_jak_pracujeme",
+    "source": "Jak pracujeme - Web video.mp4",
+    "sourceBytes": 643565902,
+    "web": "assets/video/01_jak_pracujeme.mp4",
+    "webBytes": 17188924,
+    "durationSeconds": 336.83,
+    "sound": "Original audio, complete recording; no added music"
+  },
+  {
+    "id": "02_uvodni_sluzba",
+    "source": "Predani_vyvojari_2026-12-28\\Uvodní služba video.mp4",
+    "sourceBytes": 204647541,
+    "web": "assets/video/02_uvodni_sluzba.mp4",
+    "webBytes": 5695635,
+    "durationSeconds": 110.81,
+    "sound": "Original audio, complete recording; no added music"
+  },
+  {
+    "id": "03_pepa_pribeh",
+    "source": "Predani_vyvojari_2026-12-28\\Proč dělám to co dělám web video.mp4",
+    "sourceBytes": 296855259,
+    "web": "assets/video/03_pepa_pribeh.mp4",
+    "webBytes": 6741344,
+    "durationSeconds": 158.27,
+    "sound": "Original audio, complete recording; no added music"
+  },
+  {
+    "id": "04_ucely_litecomu",
+    "source": "Jake jsou učely Litecomu Web video.mp4",
+    "sourceBytes": 838980926,
+    "web": "assets/video/04_ucely_litecomu.mp4",
+    "webBytes": 22358079,
+    "durationSeconds": 437.67,
+    "sound": "Original audio, complete recording; no added music"
+  }
+]

@@ -1,0 +1,252 @@
+{
+  "hero-a": {
+    "id": 79,
+    "source": "Kancelář/litecom kancelar renei_13.jpg",
+    "available": true,
+    "sourceBytes": 16863372,
+    "matchesManifestBytes": true,
+    "width": 6969,
+    "height": 4263,
+    "transparent": false
+  },
+  "hero-b": {
+    "id": 97,
+    "source": "Kancelář/litecom kancelar renei_9.jpg",
+    "available": true,
+    "sourceBytes": 16426456,
+    "matchesManifestBytes": true,
+    "width": 6365,
+    "height": 4008,
+    "transparent": false
+  },
+  "rizeni": {
+    "id": 89,
+    "source": "Kancelář/litecom kancelar renei_22.jpg",
+    "available": true,
+    "sourceBytes": 13699406,
+    "matchesManifestBytes": true,
+    "width": 5978,
+    "height": 3995,
+    "transparent": false
+  },
+  "vedeni": {
+    "id": 83,
+    "source": "Kancelář/litecom kancelar renei_17.jpg",
+    "available": true,
+    "sourceBytes": 18624776,
+    "matchesManifestBytes": true,
+    "width": 6730,
+    "height": 4427,
+    "transparent": false
+  },
+  "obchod": {
+    "id": 73,
+    "source": "Flipchart Pepa/litecom flipchart pepa renei_2.jpg",
+    "available": true,
+    "sourceBytes": 13023260,
+    "matchesManifestBytes": true,
+    "width": 7008,
+    "height": 4672,
+    "transparent": false
+  },
+  "rozvoj": {
+    "id": 88,
+    "source": "Kancelář/litecom kancelar renei_21.jpg",
+    "available": true,
+    "sourceBytes": 16790102,
+    "matchesManifestBytes": true,
+    "width": 6462,
+    "height": 4308,
+    "transparent": false
+  },
+  "predani": {
+    "id": 91,
+    "source": "Kancelář/litecom kancelar renei_3.jpg",
+    "available": true,
+    "sourceBytes": 19881329,
+    "matchesManifestBytes": true,
+    "width": 7008,
+    "height": 4672,
+    "transparent": false
+  },
+  "spoluprace": {
+    "id": 90,
+    "source": "Kancelář/litecom kancelar renei_23.jpg",
+    "available": true,
+    "sourceBytes": 12460558,
+    "matchesManifestBytes": true,
+    "width": 6502,
+    "height": 4335,
+    "transparent": false
+  },
+  "diagnostika": {
+    "id": 77,
+    "source": "Kancelář/litecom kancelar renei_11.jpg",
+    "available": true,
+    "sourceBytes": 16672739,
+    "matchesManifestBytes": true,
+    "width": 6638,
+    "height": 4425,
+    "transparent": false
+  },
+  "testy": {
+    "id": 103,
+    "source": "Pepa Emoti/emoti png josef oralek renei_14.png",
+    "available": true,
+    "sourceBytes": 8505571,
+    "matchesManifestBytes": true,
+    "width": 2910,
+    "height": 4636,
+    "transparent": true
+  },
+  "test-obchodnika": {
+    "id": 99,
+    "source": "Pepa Emoti/emoti png josef oralek renei_10.png",
+    "available": true,
+    "sourceBytes": 11305847,
+    "matchesManifestBytes": true,
+    "width": 2732,
+    "height": 5038,
+    "transparent": true
+  },
+  "komunikacni-test": {
+    "id": 109,
+    "source": "Pepa Emoti/emoti png josef oralek renei_20.png",
+    "available": true,
+    "sourceBytes": 13509933,
+    "matchesManifestBytes": true,
+    "width": 4505,
+    "height": 5198,
+    "transparent": true
+  },
+  "test-samostatnosti": {
+    "id": 110,
+    "source": "Pepa Emoti/emoti png josef oralek renei_21.png",
+    "available": true,
+    "sourceBytes": 10973677,
+    "matchesManifestBytes": true,
+    "width": 4207,
+    "height": 4733,
+    "transparent": true
+  },
+  "test-finance": {
+    "id": 75,
+    "source": "Kancelář/litecom kancelar renei_1.jpg",
+    "available": true,
+    "sourceBytes": 18094737,
+    "matchesManifestBytes": true,
+    "width": 6973,
+    "height": 4340,
+    "transparent": false
+  },
+  "tym": {
+    "id": 158,
+    "source": "Skupinky/Png/litecom png skupiny renei_10.png",
+    "available": true,
+    "sourceBytes": 27752943,
+    "matchesManifestBytes": true,
+    "width": 6058,
+    "height": 3802,
+    "transparent": true
+  },
+  "kariera": {
+    "id": 154,
+    "source": "Skupinky/litecom skupiny renei_7.jpg",
+    "available": true,
+    "sourceBytes": 6547878,
+    "matchesManifestBytes": true,
+    "width": 4203,
+    "height": 3515,
+    "transparent": false
+  },
+  "kontakty": {
+    "id": 87,
+    "source": "Kancelář/litecom kancelar renei_20.jpg",
+    "available": true,
+    "sourceBytes": 17361283,
+    "matchesManifestBytes": true,
+    "width": 6484,
+    "height": 4323,
+    "transparent": false
+  },
+  "treninky": {
+    "id": 39,
+    "source": "DSC_0567.jpg",
+    "available": true,
+    "sourceBytes": 7682548,
+    "matchesManifestBytes": true,
+    "width": 4315,
+    "height": 2858,
+    "transparent": false
+  },
+  "trenink-hero": {
+    "id": 14,
+    "source": "DSC_0524.jpg",
+    "available": true,
+    "sourceBytes": 8628670,
+    "matchesManifestBytes": true,
+    "width": 4820,
+    "height": 3193,
+    "transparent": false
+  },
+  "trenink-galerie-1": {
+    "id": 13,
+    "source": "DSC_0521.jpg",
+    "available": true,
+    "sourceBytes": 9813523,
+    "matchesManifestBytes": true,
+    "width": 4599,
+    "height": 3046,
+    "transparent": false
+  },
+  "trenink-galerie-2": {
+    "id": 26,
+    "source": "DSC_0540.jpg",
+    "available": true,
+    "sourceBytes": 8042898,
+    "matchesManifestBytes": true,
+    "width": 4783,
+    "height": 3168,
+    "transparent": false
+  },
+  "trenink-galerie-3": {
+    "id": 33,
+    "source": "DSC_0553.jpg",
+    "available": true,
+    "sourceBytes": 6431833,
+    "matchesManifestBytes": true,
+    "width": 4048,
+    "height": 2681,
+    "transparent": false
+  },
+  "trenink-galerie-4": {
+    "id": 69,
+    "source": "DSC_5432.jpg",
+    "available": true,
+    "sourceBytes": 7548197,
+    "matchesManifestBytes": true,
+    "width": 4697,
+    "height": 3111,
+    "transparent": false
+  },
+  "workshop-2": {
+    "id": 64,
+    "source": "DSC_5424.jpg",
+    "available": true,
+    "sourceBytes": 6946439,
+    "matchesManifestBytes": true,
+    "width": 4473,
+    "height": 2963,
+    "transparent": false
+  },
+  "workshop-3": {
+    "id": 71,
+    "source": "DSC_5444.jpg",
+    "available": true,
+    "sourceBytes": 13830147,
+    "matchesManifestBytes": true,
+    "width": 6020,
+    "height": 3822,
+    "transparent": false
+  }
+}
