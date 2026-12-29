@@ -1,0 +1,41 @@
+# Litecom — technické předání testovací verze
+
+Pracovní větev: `zadani-2026-12-28-puvodni-vzhled`, založená přímo na původním GitHub commitu `1473ca53d682a7fa132f4f3953397dae915134b7`. Předchozí pokus o změnu grafiky není základem této verze.
+
+## Pro prezentaci
+
+Otevřete http://127.0.0.1:4186/review/index.html při spuštěném serveru. Homepage A: `/?stranka=uvod&hero=a`, B: `/?stranka=uvod&hero=b`. Přehled obsahuje všechny routy, média, otevřené body a 58 snímků na 1440/390 px. Postup prezentace je v PREZENTACE.md, vyplněná kontrola v KONTROLA_PREDANI.md a stav závislostí v AUDIT_ZADANI.md.
+
+Samostatné spuštění: `SPUSTIT-NAHLED.cmd` nebo `node tools/server.cjs`. Je potřeba Node.js. Pro běžný náhled se neinstalují závislosti a není potřeba Python. ZIP vedle repozitáře obsahuje statický web, webová média, snímky, dokumentaci a místní server; neobsahuje objemné originály, přístupové údaje ani node_modules. Místní URL je dostupná jen na daném počítači.
+
+## Zachovaný vzhled a dodané změny
+
+`style.css`, `hero.css` a `navigation.css` jsou bajtově stejné jako v původním GitHub commitu. Vedle toho se ověřuje i shoda vypočtené typografie, tlačítek, testových karet a newsletteru a původní struktura sloupců stávajících stránek. Fotografie byly v původních kontejnerech nahrazené předepsanými originály z mapy 04. Nové stránky využívají původní komponenty.
+
+`zadani.css` doplňuje jen čtyři problémové karty a jejich responzivitu, kompaktní čísla pod hero, malé video a drobný akcent testů, čitelnost video poznámky, zalamování delšího CTA a původní rozbalovací menu při nedostatku místa. Neobsahuje novou barevnost, typografii ani celkový redesign.
+
+Zapojené jsou schválené routy a copy, osm testových vstupů s původními dotazníky, skutečné reference, kontextové odkazy, oddělené formuláře a čtyři hlavní videonahrávky. Homepage má devět bloků a tři videa. Zdroje fotografií s ID a stavem jsou v `review/photo-sources.json`; původní a webové velikosti/délky videí v `review/video-sources.json`. Galerie tréninku obsahuje čtyři přesné soubory podle zadání.
+
+## Ověření
+
+`npm.cmd test` používá místní Playwright a oddělený server na portu 4187. Sada obsahuje 15 scénářů: původní CSS a computed styles; všech 28 rout na 360/390/768/1280/1440 px; devět bloků a A/B; struktura původních podstránek; navigace a klávesnice; kontaktní alternativy a dvojklik; téma/UTM a historie; reference a osm testových cílů; oddělený trénink/newsletter; ID fotografií a průhlednost; metadata/přehrávání/přetáčení/titulky všech čtyř videí; chybový stav; byte ranges; interní odkazy/kotvy; pomalejší mobilní připojení.
+
+Sada neodesílá produkční formuláře a netvrdí, že ověřila doručení e-mailů nebo obchodních leadů. Externí font je pro srovnávací test vypnutý pro obě verze stejně. Finální snímky vytváří `tools/capture-live.cjs` proti skutečnému náhledu s načteným původním písmem.
+
+Výsledek posledního dokončeného běhu je uvedený v `review/OVERENI.md`.
+
+## Sestavení a zdroje
+
+- `tools/build_content.py`: schválený text 02 → content.js; fotografie podle původního manifestu → responzivní WebP, zachování alfa kanálu, kopie posterů a titulků. Originály čte ze sousední `!!foceni-10-2026` a `Predani_vyvojari_2026-12-28/fotky_web`. Obsah je dodaný lokálně, Google účet není potřeba.
+- `tools/prepare-videos.py`: celé dodané master nahrávky → H.264/AAC 1280 px, původní zvuk, faststart. K převodu je místní `@ffmpeg-installer/win32-x64`. Videa se nekrátí a nic se do nich nepřidává.
+- `tools/apply-handover.py`: z podkladů `handover-shared.js`, `handover-templates.js`, `handover-existing-pages.js`, `handover-runtime.js` a původního Git commitu sestaví app.js/index.html/zadani.css. Generované soubory neupravovat ručně. Skript kontroluje shodu původních tří CSS.
+- `tools/build-review.py`: prezentační přehled a pracovní mapa migrace podle 05.
+- `tools/package-preview.py`: přenosný prezentační ZIP vedle repozitáře.
+
+## Otevřené před produkcí
+
+Potvrdit hero A/B, mediální práva, tým/kontakty/statistiky/reference, podmínky konzultace a diagnostiky, tréninkový termín a nabídku, právní informace, endpointy a příjemce, doručení výsledků a přehledu 15 chyb. Titulky mají zatím dodaný automatický přepis. Záznam tréninku není dodaný; zatím je povolený označený náhled ze skutečných fotografií s odkazem na původní web.
+
+Termín je z jediného konfiguračního místa v handover-runtime.js jako nepotvrzený. Nevytváří se rezervace neexistujícího workshopu. Formuláře i newsletter jsou výslovně testovací; debug pouze v paměti bez kontaktů, odpovědí a skóre. Události reálného přijetí leadu a dokončení externích testů se nepředstírají.
+
+Větev a preview jsou lokální. Na GitHub se nic nepushovalo. Produkční web, kampaně, měření ani přesměrování se neměnily.
