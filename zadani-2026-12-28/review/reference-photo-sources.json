@@ -1,0 +1,18 @@
+[
+  {
+    "file": "assets/reference-tanker.webp",
+    "page": "https://www.litecom.cz/cs/case-study/10626-pavel-pinter",
+    "image": "https://www.litecom.cz/website/var/tmp/image-thumbnails/0/1545/thumb__ArticleImage/tanker-auto.jpeg",
+    "width": 725,
+    "height": 220,
+    "use": "Actual case-study image; no inferred portrait identity."
+  },
+  {
+    "file": "assets/reference-hungaro.webp",
+    "page": "https://www.litecom.cz/cs/case-study/9135-robert-filiczky",
+    "image": "https://www.litecom.cz/website/var/tmp/image-thumbnails/0/1404/thumb__ArticleImage/robert-filiczky-kopie-.jpeg",
+    "width": 725,
+    "height": 439,
+    "use": "Actual case-study image; no inferred portrait identity."
+  }
+]

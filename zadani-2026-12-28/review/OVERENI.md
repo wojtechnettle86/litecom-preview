@@ -1,6 +1,6 @@
 # Výsledek ověření
 
-Poslední kompletní běh `npm.cmd test`: **20 scénářů prošlo, 0 selhalo, 0 přeskočeno** (42,2 sekundy). Ověřeno po opravě skladby HP a titulků. Nové geometrické kontroly porovnávají zarovnání nadpisů, obrazových ploch, CTA a spodních okrajů karet na 1440/1280/768/390 px. Obnoveno všech 58 snímků s načteným původním písmem.
+Poslední kompletní běh `npm.cmd test`: **24 scénářů prošlo, 0 selhalo, 0 přeskočeno** (2,7 minuty). Ověřeno po opravě skladby HP a titulků. Nové geometrické kontroly porovnávají zarovnání nadpisů, obrazových ploch, CTA a spodních okrajů karet na 1440/1280/768/390 px. Obnoveno všech 58 snímků s načteným původním písmem.
 
 - 28 rout na 1440/1280/768/390/360 px: jedno H1, žádné interní značky copy, všechny vložené obrázky dekódovatelné a bez vodorovného přetékání.
 - Původní tři CSS bajtově shodné s GitHub základem. Vypočtená typografie, tlačítka, testové karty a newsletter odpovídají původní verzi na desktopu i mobilu. Stávající podstránky mají zachované původní sloupce a komponenty; zdroje fotografií odpovídají mapě zadání.
@@ -20,3 +20,5 @@ Titulky: nejvýše 2 řádky, nejvýše 42 znaků na řádek, nejdelší úsek 7
 Vizuální oprava: původní Nunito dodané lokálně; ověřené načtení 400/900 při blokovaném Google Fonts na 1440/1280/768/390 px. Původní a aktuální stránka porovnané se stejným skutečným písmem; shodná geometrie sloupců a nadpisu sekce postupu na desktopu i mobilu. Snímkování odmítne uložit náhradní font.
 
 Podstránky: rozšířená kontrola přiřazení médií o ID 072/074/075/099 a 033/064/071 v obecné šabloně workshopu. Dva nové scénáře kontrolují zachování všech schválených nadpisů a odrážek na 7 obsahových stránkách, dvousloupcové uspořádání s fotografií na desktopu, skládání na mobilu, přednost startu testů a absenci vymyšleného termínu workshopu. Po závěrečném ořezu referenčních portrétů a spojení navazujících bloků prošlo také všech 5 dotčených kontrol.
+
+Revize podle schválených připomínek k v01: 24/24 prošlo po dokončení všech změn. Čtyři nové scénáře kontrolují obrázkové karty, velké konzultační video a CTA, velká písmena a odstranění šipek, automatické otevření aktuálního podmenu, sticky hlavičku, návrat nahoru a fokus, přestavěné čtyři služby, tři zbývající oblasti, načtení autentických případových obrázků a animace všech sedmi HP nadpisů včetně režimu omezeného pohybu. Podrobný seznam: PRIPOMINKY_V01.md.
