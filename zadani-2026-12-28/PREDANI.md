@@ -18,7 +18,7 @@ Zapojené jsou schválené routy a copy, osm testových vstupů s původními do
 
 ## Ověření
 
-`npm.cmd test` používá místní Playwright a oddělený server na portu 4187. Sada obsahuje 18 scénářů včetně geometrie HP karet a návaznosti videí: původní CSS a computed styles; všech 28 rout na 360/390/768/1280/1440 px; devět bloků a A/B; struktura původních podstránek; navigace a klávesnice; kontaktní alternativy a dvojklik; téma/UTM a historie; reference a osm testových cílů; oddělený trénink/newsletter; ID fotografií a průhlednost; metadata/přehrávání/přetáčení/titulky všech čtyř videí; chybový stav; byte ranges; interní odkazy/kotvy; pomalejší mobilní připojení.
+`npm.cmd test` používá místní Playwright a oddělený server na portu 4187. Sada obsahuje 20 scénářů včetně geometrie HP karet a návaznosti videí: původní CSS a computed styles; všech 28 rout na 360/390/768/1280/1440 px; devět bloků a A/B; struktura původních podstránek; navigace a klávesnice; kontaktní alternativy a dvojklik; téma/UTM a historie; reference a osm testových cílů; oddělený trénink/newsletter; ID fotografií a průhlednost; metadata/přehrávání/přetáčení/titulky všech čtyř videí; chybový stav; byte ranges; interní odkazy/kotvy; pomalejší mobilní připojení.
 
 Sada neodesílá produkční formuláře a netvrdí, že ověřila doručení e-mailů nebo obchodních leadů. Srovnávací test používá původní Nunito z lokálních souborů pro obě verze. Finální snímky vytváří `tools/capture-live.cjs` proti skutečnému náhledu s načteným původním písmem.
 
@@ -45,3 +45,6 @@ Aktualizace HP: sjednocená výška a zarovnání referencí, nadpisy a texty pr
 
 
 Oprava vizuální shody HP: původní Nunito je přiložené lokálně (assets/fonts, včetně licence), aby výpadek Google Fonts neměnil zalomení a výšky sekcí. Původní tři CSS zůstávají zachované. Obnovené původní wrap/about-grid, tests-intro a výrazné tlačítko pod referencemi; statické reference používají původní krémovou plochu bez přidaných bílých boxů. Srovnávací test používá skutečné stejné písmo pro obě verze a ověřuje také geometrii původní sekce postupu. Změny počtu a pořadí bloků, tři statické reference a videa jsou předepsané v 00/01/04 a zůstávají zachované.
+
+
+Podstránky a fotografie: doplněné motivy mapy 04 pro Jak pracujeme (074), Blog (072), prodejní test (099), finanční test (075) a obecnou šablonu workshopu (033/064/071). Hlavní služby, diagnostika a komunikační trénink mají předepsaný hlavní snímek vedle souvisejícího copy v původním about-grid; další obsah členěný podle schválených nadpisů do původních two-column sekcí. Testové fotografie jsou pod vstupním CTA a nezdržují začátek testu. Žádné nové termíny workshopu ani vymyšlené klientské fotografie.

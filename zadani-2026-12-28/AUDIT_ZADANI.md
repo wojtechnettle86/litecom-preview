@@ -32,3 +32,6 @@ Aktualizace HP: sjednocená výška a zarovnání referencí, nadpisy a texty pr
 
 
 Oprava vizuální shody HP: původní Nunito je přiložené lokálně (assets/fonts, včetně licence), aby výpadek Google Fonts neměnil zalomení a výšky sekcí. Původní tři CSS zůstávají zachované. Obnovené původní wrap/about-grid, tests-intro a výrazné tlačítko pod referencemi; statické reference používají původní krémovou plochu bez přidaných bílých boxů. Srovnávací test používá skutečné stejné písmo pro obě verze a ověřuje také geometrii původní sekce postupu. Změny počtu a pořadí bloků, tři statické reference a videa jsou předepsané v 00/01/04 a zůstávají zachované.
+
+
+Podstránky a fotografie: doplněné motivy mapy 04 pro Jak pracujeme (074), Blog (072), prodejní test (099), finanční test (075) a obecnou šablonu workshopu (033/064/071). Hlavní služby, diagnostika a komunikační trénink mají předepsaný hlavní snímek vedle souvisejícího copy v původním about-grid; další obsah členěný podle schválených nadpisů do původních two-column sekcí. Testové fotografie jsou pod vstupním CTA a nezdržují začátek testu. Žádné nové termíny workshopu ani vymyšlené klientské fotografie.

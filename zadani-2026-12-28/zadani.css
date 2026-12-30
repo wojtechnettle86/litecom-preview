@@ -79,3 +79,6 @@ body{font-family:"Nunito Local",Nunito,Arial,sans-serif}
 .homepage-reference-grid .placeholder-body{padding:26px 0 0}
 .homepage-reference-grid .placeholder-body h3{min-height:0;margin-bottom:16px}
 .homepage-reference-grid .reference-card-media-text{background:#eee6c9}
+/* Detail pages use the same about-grid/two-column components as the homepage. */
+.real-reference-card>.reference-card-media{object-position:center top}.detail-single-reference,.detail-related .test-grid{grid-template-columns:1fr}.detail-two-references{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:520px){.detail-two-references{grid-template-columns:1fr}}
+.detail-photo{width:100%;height:auto;display:block}.detail-copy{max-width:760px}.detail-copy li,.detail-section li{line-height:1.65;margin-bottom:12px}.detail-copy .zadani-action{margin-top:24px}.detail-test-layout{grid-template-columns:minmax(0,1fr) minmax(0,.45fr)}.detail-test-layout .zadani-test-accent{justify-self:end;width:100%}.zadani-test-accent.zadani-test-photo{max-width:320px}@media(max-width:800px){.detail-test-layout{grid-template-columns:1fr}.detail-test-layout .zadani-test-accent{justify-self:start}}
