@@ -25,3 +25,6 @@ Podrobnosti: `KONTROLA_PREDANI.md`, `AUDIT_ZADANI.md`, `PREDANI.md`. Produkční
 
 
 Aktualizace HP: sjednocená výška a zarovnání referencí, nadpisy a texty problémových karet od horního okraje, původní komponenty pro video a text. Původní tři CSS zůstávají shodné; samotná shoda CSS není důkazem shodného rozložení. Odkazy formulářů a patičky vedou na https://www.litecom.cz/cs/ochrana-osobnich-udaju-gdpr . Přehled technické kontroly titulků: review/caption-check.json.
+
+
+Oprava vizuální shody HP: původní Nunito je přiložené lokálně (assets/fonts, včetně licence), aby výpadek Google Fonts neměnil zalomení a výšky sekcí. Původní tři CSS zůstávají zachované. Obnovené původní wrap/about-grid, tests-intro a výrazné tlačítko pod referencemi; statické reference používají původní krémovou plochu bez přidaných bílých boxů. Srovnávací test používá skutečné stejné písmo pro obě verze a ověřuje také geometrii původní sekce postupu. Změny počtu a pořadí bloků, tři statické reference a videa jsou předepsané v 00/01/04 a zůstávají zachované.

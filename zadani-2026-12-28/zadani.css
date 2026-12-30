@@ -29,3 +29,53 @@
 @media(max-width:650px){.header{height:auto;min-height:156px}.header-actions .nav-contact{white-space:normal;min-width:0}.header nav{top:100%}}
 /* Original collapsed navigation, used when seven entries no longer fit. */
 @media(min-width:1351px){.header.zadani-menu-collapsed{height:90px;display:grid;grid-template-columns:1fr auto auto;gap:20px;padding-inline:5%}.header.zadani-menu-collapsed .brand img{width:150px}.header.zadani-menu-collapsed .header-phone{grid-column:2;grid-row:1;border:0;padding:12px 0;font-size:18px}.header.zadani-menu-collapsed .menu-toggle{display:flex;grid-column:3;grid-row:1;font-size:17px;align-items:center;gap:14px;padding:12px 17px;min-height:48px;background:#e6eef4;border:1px solid #c9d9e4;color:var(--navy);border-radius:5px;font-weight:900}.header.zadani-menu-collapsed nav{display:none;position:absolute;top:90px;left:0;right:0;max-height:calc(100dvh - 90px);overflow-y:auto;flex:none;justify-content:flex-start;background:#fff;box-shadow:0 18px 28px #0a2e4929;padding:20px 5%;font-size:19px;gap:8px;align-items:stretch}.header.zadani-menu-collapsed nav.open{display:flex;flex-direction:column}.header.zadani-menu-collapsed nav>a:not(.nav-contact){padding:15px 16px}.header.zadani-menu-collapsed .nav-dropdown{width:100%}.header.zadani-menu-collapsed .nav-dropdown-heading{justify-content:space-between}.header.zadani-menu-collapsed nav .nav-dropdown-heading>a{flex:1;padding:15px 16px}.header.zadani-menu-collapsed .submenu-toggle{width:52px;height:55px;background:#e6eef4}.header.zadani-menu-collapsed .nav-submenu{position:static;width:100%;box-shadow:none;margin-top:7px;padding:6px 9px;border:0;border-left:3px solid var(--yellow);border-radius:0;background:#f2f6f8}.header.zadani-menu-collapsed .nav-submenu>a{font-size:18px;padding:15px!important}.header.zadani-menu-collapsed .nav-contact{font-size:19px;justify-content:space-between;margin-top:6px}.header.zadani-menu-collapsed nav a[aria-current=page]{padding:15px 16px}.header.zadani-menu-collapsed .nav-dropdown-heading.current-section>a[aria-current=page]{box-shadow:none;background:transparent}.header.zadani-menu-collapsed .header-phone{padding:12px 16px;margin-left:0}.header.zadani-menu-collapsed .header-actions{grid-column:2;grid-row:1;padding-left:0;margin-left:0;border:0;gap:12px}.header.zadani-menu-collapsed .header-actions .header-phone{font-size:16px}.header.zadani-menu-collapsed .header-actions .nav-contact{font-size:16px;padding:13px 16px;min-height:48px}.header.zadani-menu-collapsed .menu-toggle{grid-column:3}.header.zadani-menu-collapsed{gap:18px}}
+
+/* The original Nunito, served locally so the original typography survives blocked Google Fonts. */
+@font-face {
+  font-family: 'Nunito Local';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/nunito-1.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Nunito Local';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/nunito-2.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Nunito Local';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/nunito-3.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Nunito Local';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/nunito-4.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Nunito Local';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(assets/fonts/nunito-5.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Nunito Local';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(assets/fonts/nunito-6.ttf) format('truetype');
+}
+body{font-family:"Nunito Local",Nunito,Arial,sans-serif}
+/* Homepage reuses the original section wrappers, reference surface and test heading width. */
+.homepage-reference-grid .placeholder-card{background:transparent;border:0}
+.homepage-reference-grid .placeholder-body{padding:26px 0 0}
+.homepage-reference-grid .placeholder-body h3{min-height:0;margin-bottom:16px}
+.homepage-reference-grid .reference-card-media-text{background:#eee6c9}
