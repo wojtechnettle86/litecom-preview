@@ -1,0 +1,35 @@
+{
+  "cssSource": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap",
+  "files": [
+    {
+      "file": "nunito-1.ttf",
+      "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDLshRTM.ttf",
+      "bytes": 125528
+    },
+    {
+      "file": "nunito-2.ttf",
+      "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhRTM.ttf",
+      "bytes": 125652
+    },
+    {
+      "file": "nunito-3.ttf",
+      "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDGUmRTM.ttf",
+      "bytes": 125536
+    },
+    {
+      "file": "nunito-4.ttf",
+      "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDFwmRTM.ttf",
+      "bytes": 125464
+    },
+    {
+      "file": "nunito-5.ttf",
+      "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDDsmRTM.ttf",
+      "bytes": 125416
+    },
+    {
+      "file": "nunito-6.ttf",
+      "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDBImRTM.ttf",
+      "bytes": 125376
+    }
+  ]
+}
