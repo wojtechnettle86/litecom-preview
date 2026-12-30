@@ -3,257 +3,346 @@
 Jak pracujeme? Jak pracujeme s klienty?
 
 2
-00:00:03,020 --> 00:00:07,020
-První důležitá informace, že s každým úplně jinak.
+00:00:03,220 --> 00:00:07,020
+První důležitá informace, že s každým
+úplně jinak.
 
 3
-00:00:07,480 --> 00:00:11,940
+00:00:07,680 --> 00:00:11,940
 A proč? No protože člověk není kus hmoty,
 
 4
-00:00:12,260 --> 00:00:15,860
-takže my ho nemůžeme škatulkovat do nějakých přesných postupů.
+00:00:12,380 --> 00:00:15,860
+takže my ho nemůžeme škatulkovat do
+nějakých přesných postupů.
 
 5
-00:00:15,980 --> 00:00:18,260
+00:00:16,167 --> 00:00:18,260
 Každý potřebuje trošičku něco jiného.
 
 6
-00:00:20,280 --> 00:00:24,280
-Ale já jsem se snažil ten náš postup dát do základních bodů,
+00:00:20,540 --> 00:00:24,280
+Ale já jsem se snažil ten náš postup dát
+do základních bodů,
 
 7
-00:00:24,460 --> 00:00:30,720
-které by se dal přiřadit anebo aplikovat s každým podnikatelem,
+00:00:24,570 --> 00:00:30,720
+které by se dal přiřadit anebo aplikovat s
+každým podnikatelem,
 
 8
-00:00:31,600 --> 00:00:32,920
+00:00:31,930 --> 00:00:32,920
 s kterým pracujeme.
 
 9
-00:00:33,300 --> 00:00:36,460
+00:00:33,440 --> 00:00:36,460
 Takže první akcí je, přijdeme do firmy,
 
 10
-00:00:38,010 --> 00:00:42,410
-ukážeme podnikateli věci, které nevidí nebo vidět nechce
+00:00:38,225 --> 00:00:42,410
+ukážeme podnikateli věci, které nevidí
+nebo vidět nechce
 
 11
-00:00:42,410 --> 00:00:49,210
-a přimějeme ho podívat se na ty věci a ty věci změnit.
+00:00:42,460 --> 00:00:48,540
+a přimějeme ho podívat se na ty věci a ty
+věci
 
 12
-00:00:49,490 --> 00:00:51,490
-To není žádná násilnická akce.
+00:00:48,540 --> 00:00:49,210
+změnit.
 
 13
-00:00:53,340 --> 00:00:57,160
-Ten člověk sám musí chtít věci změnit,
+00:00:49,655 --> 00:00:51,490
+To není žádná násilnická akce.
 
 14
-00:00:57,240 --> 00:00:59,340
-ale ono je strašně těžké, abych něco viděl,
+00:00:53,565 --> 00:00:57,160
+Ten člověk sám musí chtít věci změnit,
 
 15
-00:00:59,440 --> 00:01:01,740
-když sám sobě tvrdím, že to tam není.
+00:00:57,330 --> 00:00:59,340
+ale ono je strašně těžké, abych něco
+viděl,
 
 16
-00:01:03,400 --> 00:01:08,540
-Ale pokud my neuvidíme, jak něco opravdu funguje,
+00:00:59,515 --> 00:01:01,740
+když sám sobě tvrdím, že to tam není.
 
 17
-00:01:10,310 --> 00:01:14,050
-tak my nemůžeme v té oblasti nic změnit. Je to tak?
+00:01:03,470 --> 00:01:08,540
+Ale pokud my neuvidíme, jak něco opravdu
+funguje,
 
 18
-00:01:16,460 --> 00:01:21,540
-Jakou jednoho podnikatele, kam jsem přišel a na první konzultaci
+00:01:10,360 --> 00:01:13,630
+tak my nemůžeme v té oblasti nic změnit.
 
 19
-00:01:21,540 --> 00:01:26,280
-jsem mu řekl jednoduše, kámo, tobě to nevychází,
+00:01:13,630 --> 00:01:14,050
+Je to tak?
 
 20
-00:01:26,440 --> 00:01:28,960
-některé výrobky musíš zdražit až dvojnásobně.
+00:01:16,830 --> 00:01:21,540
+Jakou jednoho podnikatele, kam jsem přišel
+a na první konzultaci
 
 21
-00:01:29,240 --> 00:01:33,160
-On mi řekl, já nemůžu, oni by mě opustili tími partneři.
+00:01:21,630 --> 00:01:26,280
+jsem mu řekl jednoduše, kámo, tobě to
+nevychází,
 
 22
-00:01:33,160 --> 00:01:36,540
-podotýkám partneři byly korporáty z Německa.
+00:01:26,710 --> 00:01:28,960
+některé výrobky musíš zdražit až
+dvojnásobně.
 
 23
-00:01:39,000 --> 00:01:43,640
-Musíme zlepšit firemní procesy, mi řekl.
+00:01:29,520 --> 00:01:33,160
+On mi řekl, já nemůžu, oni by mě opustili
+tími partneři.
 
 24
-00:01:44,460 --> 00:01:48,340
-Ok, budeme zlepšovat firemní procesy, ale stejně musí zdražit.
+00:01:33,580 --> 00:01:36,540
+podotýkám partneři byly korporáty z
+Německa.
 
 25
-00:01:49,460 --> 00:01:53,540
-Dobře, dobře, dobře, změníme, teda zlepšíme firemní procesy
+00:01:39,020 --> 00:01:43,640
+Musíme zlepšit firemní procesy, mi řekl.
 
 26
-00:01:53,540 --> 00:01:56,940
-a pak uvidíme. No tak jsme zlepšovali firemní procesy,
+00:01:44,930 --> 00:01:48,340
+Ok, budeme zlepšovat firemní procesy, ale
+stejně musí zdražit.
 
 27
-00:01:57,020 --> 00:02:01,080
-trvalo to 14 měsíců, firmu jsme vyšperkovali a za 14 měsíců
+00:01:49,710 --> 00:01:53,540
+Dobře, dobře, dobře, změníme, teda
+zlepšíme firemní procesy
 
 28
-00:02:01,080 --> 00:02:05,100
-za mnou přišel a říká mi, ty Pepo, musíme zdražit.
+00:01:53,600 --> 00:01:56,940
+a pak uvidíme. No tak jsme zlepšovali
+firemní procesy,
 
 29
-00:02:05,100 --> 00:02:25,950
-Tak jo, tak jdeme zdražovat. Dostal coaching, sebral odvahu a jel se pohádat do Německa o svou vlastní cenu. A víte, jak to dopadlo? Nikdo ho neopustil. Ceny obhájil a fungoval dál. Akorát ztratil 14 měsíců.
+00:01:57,060 --> 00:02:01,080
+trvalo to 14 měsíců, firmu jsme
+vyšperkovali a za 14 měsíců
 
 30
-00:02:27,370 --> 00:02:30,840
-Ale to není důležité. On to dokázal.
+00:02:01,140 --> 00:02:05,100
+za mnou přišel a říká mi, ty Pepo, musíme
+zdražit.
 
 31
-00:02:31,280 --> 00:02:36,140
-Takže vlastně první akce, co je, kterou děláme s podnikateli,
+00:02:05,680 --> 00:02:11,660
+Tak jo, tak jdeme zdražovat. Dostal
+coaching, sebral odvahu
 
 32
-00:02:36,840 --> 00:02:40,720
-tak jim ukazujeme věci, které nechcou vidět
+00:02:11,660 --> 00:02:15,020
+a jel se pohádat do Německa o svou vlastní
+cenu.
 
 33
-00:02:40,720 --> 00:02:46,080
-a dodáváme jí dostatek odvahy k tomu, aby je mohli změnit a změnili je.
+00:02:15,020 --> 00:02:18,860
+A víte, jak to dopadlo? Nikdo ho
+neopustil.
 
 34
-00:02:46,340 --> 00:02:47,660
-Takže to je první věc.
+00:02:18,860 --> 00:02:25,160
+Ceny obhájil a fungoval dál. Akorát
+ztratil 14
 
 35
-00:02:49,190 --> 00:02:54,990
-Druhá akce, kterou děláme, je, že podnikatele
+00:02:25,160 --> 00:02:25,950
+měsíců.
 
 36
-00:02:54,990 --> 00:03:02,350
-vytrénujeme v základní technologii základní schopnosti,
+00:02:27,565 --> 00:02:30,840
+Ale to není důležité. On to dokázal.
 
 37
-00:03:02,430 --> 00:03:06,830
-kterou potřebuje k tomu, aby vůbec mohl tvořit úspěšnou firmu.
+00:02:31,490 --> 00:02:36,140
+Takže vlastně první akce, co je, kterou
+děláme s podnikateli,
 
 38
-00:03:07,190 --> 00:03:11,930
-A víte, jaká to je? Tak to je schopnost komunikovat.
+00:02:36,910 --> 00:02:40,720
+tak jim ukazujeme věci, které nechcou
+vidět
 
 39
-00:03:12,030 --> 00:03:18,170
-Protože pokud já neumím předat myšlenku, může být sebe chytřejší,
+00:02:40,780 --> 00:02:46,080
+a dodáváme jí dostatek odvahy k tomu, aby
+je mohli změnit a změnili je.
 
 40
-00:03:19,620 --> 00:03:24,320
-tak jaksi kolem mě sedít, věci nebudou.
+00:02:46,500 --> 00:02:47,660
+Takže to je první věc.
 
 41
-00:03:24,930 --> 00:03:37,250
-Takže to je druhá akce. My děláme to, že uschopňujeme naše klienty v tom, aby uměli dobře komunikovat.
+00:02:49,505 --> 00:02:54,990
+Druhá akce, kterou děláme, je, že
+podnikatele
 
 42
-00:03:37,790 --> 00:03:44,150
-Komunikovat tak, aby jejich okolí od nich komunikací přijímalo a řídilo se jí.
+00:02:55,020 --> 00:03:01,020
+vytrénujeme v základní technologii
 
 43
-00:03:44,150 --> 00:03:56,380
-Třetí akcí je, že vytrénujeme, naučíme naše klienty v umění organizovat.
+00:03:01,020 --> 00:03:02,350
+základní schopnosti,
 
 44
-00:03:56,380 --> 00:04:01,600
-To znamená rozdělit svou firmu do funkčních částí,
+00:03:02,647 --> 00:03:06,830
+kterou potřebuje k tomu, aby vůbec mohl
+tvořit úspěšnou firmu.
 
 45
-00:04:01,700 --> 00:04:04,540
-které se starají o určité oblasti,
+00:03:07,660 --> 00:03:11,930
+A víte, jaká to je? Tak to je schopnost
+komunikovat.
 
 46
-00:04:04,580 --> 00:04:07,340
-bez kterých nemůže firma existovat.
+00:03:12,245 --> 00:03:18,170
+Protože pokud já neumím předat myšlenku,
+může být sebe chytřejší,
 
 47
-00:04:07,460 --> 00:04:14,070
-Jako je obchod, finance, řízení, výroba
+00:03:20,113 --> 00:03:24,320
+tak jaksi kolem mě sedít, věci nebudou.
 
 48
-00:04:14,070 --> 00:04:17,190
-a vůbec celá organizace.
+00:03:25,300 --> 00:03:31,740
+Takže to je druhá akce. My děláme to, že
+uschopňujeme
 
 49
-00:04:19,280 --> 00:04:23,680
-Tyto tři kroky, které děláme, vedou k tomu,
+00:03:31,740 --> 00:03:37,250
+naše klienty v tom, aby uměli dobře
+komunikovat.
 
 50
-00:04:24,620 --> 00:04:27,960
-aby naši klienti byli efektivní v tom, co dělají.
+00:03:38,185 --> 00:03:44,150
+Komunikovat tak, aby jejich okolí od nich
+komunikací přijímalo a řídilo se jí.
 
 51
-00:04:27,960 --> 00:04:36,800
-To znamená, aby dosáhli svých výsledků za minimálních využití prostředků a času.
+00:03:44,920 --> 00:03:51,540
+Třetí akcí je, že vytrénujeme, naučíme
+naše
 
 52
-00:04:37,770 --> 00:04:39,630
-A toto je naše práce.
+00:03:51,540 --> 00:03:56,380
+klienty v umění organizovat.
 
 53
-00:04:41,580 --> 00:04:47,650
-Pokud něco dělám správně, nese to výsledky.
+00:03:56,640 --> 00:04:01,600
+To znamená rozdělit svou firmu do
+funkčních částí,
 
 54
-00:04:47,810 --> 00:04:50,530
-Pokud to správně nedělám výsledky, to nenese.
+00:04:01,830 --> 00:04:04,540
+které se starají o určité oblasti,
 
 55
-00:04:50,790 --> 00:04:55,550
-To je jediný test toho, jak dobře konám.
+00:04:04,650 --> 00:04:07,340
+bez kterých nemůže firma existovat.
 
 56
-00:04:57,120 --> 00:04:59,960
-Takže pokud chcete zlepšit své výsledky,
+00:04:07,600 --> 00:04:13,520
+Jako je obchod, finance, řízení,
 
 57
-00:04:59,960 --> 00:05:04,700
-A nebo pokud se podíváte na své výsledky a nejsou takové, jaké byste chtěli mít,
+00:04:13,520 --> 00:04:14,070
+výroba
 
 58
-00:05:05,500 --> 00:05:10,280
-tak věřte, že je jasné, že něco úplně správně neděláte.
+00:04:14,300 --> 00:04:17,190
+a vůbec celá organizace.
 
 59
-00:05:11,240 --> 00:05:13,620
-A proto, aby jsme to opravili, jsme tady my,
+00:04:19,400 --> 00:04:23,680
+Tyto tři kroky, které děláme, vedou k
+tomu,
 
 60
-00:05:13,740 --> 00:05:16,340
-protože my přijdeme a koukáme na vás venku.
+00:04:24,860 --> 00:04:27,960
+aby naši klienti byli efektivní v tom, co
+dělají.
 
 61
-00:05:16,640 --> 00:05:18,200
-My v tom nejsme zamotaní.
+00:04:28,020 --> 00:04:35,280
+To znamená, aby dosáhli svých výsledků za
+minimálních využití
 
 62
-00:05:18,480 --> 00:05:23,540
-Takže pokud chcete tyto pohledy, pokud se to chcete naučit získat odvahu,
+00:04:35,280 --> 00:04:36,800
+prostředků a času.
 
 63
-00:05:24,060 --> 00:05:26,140
-věci, které nechcete vidět, změnit,
+00:04:37,995 --> 00:04:39,630
+A toto je naše práce.
 
 64
-00:05:26,800 --> 00:05:30,080
-tak jsme tady a zavolejte a pustíme se do toho.
+00:04:41,940 --> 00:04:47,650
+Pokud něco dělám správně, nese to
+výsledky.
 
 65
-00:05:30,280 --> 00:05:30,640
+00:04:47,920 --> 00:04:50,530
+Pokud to správně nedělám výsledky, to
+nenese.
+
+66
+00:04:51,040 --> 00:04:55,550
+To je jediný test toho, jak dobře konám.
+
+67
+00:04:57,180 --> 00:04:59,960
+Takže pokud chcete zlepšit své výsledky,
+
+68
+00:04:59,960 --> 00:05:04,700
+A nebo pokud se podíváte na své výsledky a
+nejsou takové, jaké byste chtěli mít,
+
+69
+00:05:05,600 --> 00:05:10,280
+tak věřte, že je jasné, že něco úplně
+správně neděláte.
+
+70
+00:05:11,400 --> 00:05:13,620
+A proto, aby jsme to opravili, jsme tady
+my,
+
+71
+00:05:13,910 --> 00:05:16,340
+protože my přijdeme a koukáme na vás
+venku.
+
+72
+00:05:16,740 --> 00:05:18,200
+My v tom nejsme zamotaní.
+
+73
+00:05:18,680 --> 00:05:23,540
+Takže pokud chcete tyto pohledy, pokud se
+to chcete naučit získat odvahu,
+
+74
+00:05:24,170 --> 00:05:26,140
+věci, které nechcete vidět, změnit,
+
+75
+00:05:26,980 --> 00:05:30,080
+tak jsme tady a zavolejte a pustíme se do
+toho.
+
+76
+00:05:30,440 --> 00:05:30,640
 Čau.

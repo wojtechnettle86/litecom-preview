@@ -1,271 +1,411 @@
 1
-00:00:00,430 --> 00:00:31,420
-Ahoj! Jaké jsou účely Litecomu? Litecom má tři základní účely. První účel je zajistit, aby naši klienti maximálně využili svůj potenciál. Víte, proč je to tak základní pro mě? Protože vím jednu věc. V každém z nás se schovává skrytý potenciál. Ale ten je neuvěřitelně velký.
+00:00:00,430 --> 00:00:07,630
+Ahoj! Jaké jsou účely Litecomu? Litecom má
+tři základní účely.
 
 2
-00:00:31,420 --> 00:00:39,740
-To není nic malého. Mým úkolem je, abychom s klientem tento potenciál našli a využili ho.
+00:00:07,630 --> 00:00:14,050
+První účel je zajistit, aby naši klienti
 
 3
-00:00:40,520 --> 00:00:49,140
-Dám vám příklad. Mám klienta, který se jeho firma podniká v oblasti obchodu a servisu.
+00:00:14,050 --> 00:00:16,990
+maximálně využili svůj potenciál.
 
 4
-00:00:50,630 --> 00:00:56,230
-Tento klient podniká 20 let. Já jsem přišel po 20 letech k němu do firmy,
+00:00:16,990 --> 00:00:21,610
+Víte, proč je to tak základní pro mě?
 
 5
-00:00:56,230 --> 00:01:02,890
-dneska už 25 let podniká. Já jsem před pěti lety přišel k němu do firmy
+00:00:21,610 --> 00:00:28,070
+Protože vím jednu věc. V každém z nás se
+schovává skrytý potenciál.
 
 6
-00:01:02,890 --> 00:01:09,480
-a jeho zisk byl nula, rozumíte? Nula po 20 letech.
+00:00:28,070 --> 00:00:31,420
+Ale ten je neuvěřitelně velký.
 
 7
-00:01:11,250 --> 00:01:17,380
-Začal jsem s ním pracovat a za dva roky jeho zisk byl 18 milionů.
+00:00:31,450 --> 00:00:38,030
+To není nic malého. Mým úkolem je, abychom
+s klientem tento potenciál
 
 8
-00:01:20,850 --> 00:01:27,820
-Můj klient nezměnil počet zaměstnanců, můj klient nezměnil svoji klientelu,
+00:00:38,030 --> 00:00:39,740
+našli a využili ho.
 
 9
-00:01:27,820 --> 00:01:32,780
-Můj klient dokonce ani nezměnil obor, ani o kousíček.
+00:00:40,550 --> 00:00:47,250
+Dám vám příklad. Mám klienta, který se
+jeho firma podniká
 
 10
-00:01:34,060 --> 00:01:38,000
-Můj klient neinvestoval hromady peněz do marketingu.
+00:00:47,250 --> 00:00:49,140
+v oblasti obchodu a servisu.
 
 11
-00:01:38,780 --> 00:01:49,530
-Můj klient jednoduše jen zjistil, co vše je on schopen udělat se svojí firmou.
+00:00:50,980 --> 00:00:56,230
+Tento klient podniká 20 let. Já jsem
+přišel po 20 letech k němu do firmy,
 
 12
-00:01:51,190 --> 00:01:54,390
-Můj klient našel ten potenciál.
+00:00:56,477 --> 00:01:02,330
+dneska už 25 let podniká. Já jsem před
+pěti lety přišel k němu
 
 13
-00:01:55,320 --> 00:02:10,920
-Změnil postoje, natrenoval nějaké věci, které měl, šel do akce a výsledek byl ten, který jsem uvedl, z nuly na 18 milionů za dva roky.
+00:01:02,330 --> 00:01:02,890
+do firmy
 
 14
-00:02:11,500 --> 00:02:25,130
-Druhým účelem Lightcomu je zajistit, aby klient si stanovil cíle, který chce a dosáhl je.
+00:01:03,010 --> 00:01:08,870
+a jeho zisk byl nula, rozumíte? Nula po 20
 
 15
-00:02:28,530 --> 00:02:33,750
-Víte, v průběhu života nebo podnikání, když člověk kde chce něčeho dosáhnout
+00:01:08,870 --> 00:01:09,480
+letech.
 
 16
-00:02:33,750 --> 00:02:38,550
-a nepovede se mu to, tak začne slevovat ze svých požadavků.
+00:01:11,640 --> 00:01:17,380
+Začal jsem s ním pracovat a za dva roky
+jeho zisk byl 18 milionů.
 
 17
-00:02:39,210 --> 00:02:40,210
-Asi jste to zažili.
+00:01:21,055 --> 00:01:27,060
+Můj klient nezměnil počet zaměstnanců, můj
+klient nezměnil svoji
 
 18
-00:02:43,990 --> 00:02:50,230
-Jenomže tyto kompromisy způsobují, že lidé a jejich cíle ztrácí hodnotu.
+00:01:27,060 --> 00:01:27,820
+klientelu,
 
 19
-00:02:51,720 --> 00:02:57,020
-Proto mým úkolem je oživit cíle podnikatele,
+00:01:28,340 --> 00:01:32,780
+Můj klient dokonce ani nezměnil obor, ani
+o kousíček.
 
 20
-00:02:57,500 --> 00:03:01,220
-nastavit takové, které jsou potřeba a pomoct si mu v tom,
+00:01:34,390 --> 00:01:38,000
+Můj klient neinvestoval hromady peněz do
+marketingu.
 
 21
-00:03:01,220 --> 00:03:08,040
-aby těchto cílů dosáhl. Představte si jednu věc. Přišel jsem za klientem.
+00:01:38,940 --> 00:01:45,080
+Můj klient jednoduše jen zjistil, co
 
 22
-00:03:11,030 --> 00:03:20,830
-On podnikal v staré, rozbité Unimobuňce. Jeho dílna byla v podstatě z větší části na dvoře
+00:01:45,080 --> 00:01:49,530
+vše je on schopen udělat se svojí firmou.
 
 23
-00:03:22,460 --> 00:03:32,080
-a tam se trápil s tím, jak věci udělat, uspořádat a hlavně na záchod, to měl hrozně daleko.
+00:01:51,475 --> 00:01:54,390
+Můj klient našel ten potenciál.
 
 24
-00:03:34,620 --> 00:03:39,540
-Tento člověk mi řekl, že chce 7 milionů zisku ročně
+00:01:55,920 --> 00:02:01,980
+Změnil postoje, natrenoval nějaké věci,
+které měl,
 
 25
-00:03:39,540 --> 00:03:42,700
-a že to chce dosáhnout.
+00:02:01,980 --> 00:02:08,047
+šel do akce a výsledek byl ten, který jsem
+uvedl,
 
 26
-00:03:46,510 --> 00:03:49,270
-Tohodle dosáhl. Dosáhl za pár let.
+00:02:08,047 --> 00:02:10,920
+z nuly na 18 milionů za dva roky.
 
 27
-00:03:51,040 --> 00:03:55,160
-Tu firmu vybudoval. Dneska je vlastníkem několika areálů,
+00:02:11,860 --> 00:02:17,780
+Druhým účelem Litecomu je zajistit, aby
+klient
 
 28
-00:03:55,400 --> 00:03:57,520
-jeho zisky jsou násobně větší.
+00:02:17,780 --> 00:02:23,760
+si stanovil cíle, který chce
 
 29
-00:03:58,990 --> 00:04:03,560
-Ale on si řekl někde uprostřed Kopřiv,
+00:02:23,760 --> 00:02:25,130
+a dosáhl je.
 
 30
-00:04:03,800 --> 00:04:08,900
-že vybuduje firmu, která bude dělat zisk 7 milionů korun
+00:02:28,725 --> 00:02:33,750
+Víte, v průběhu života nebo podnikání,
+když člověk kde chce něčeho dosáhnout
 
 31
-00:04:08,900 --> 00:04:10,020
-a on toho dosáhl.
+00:02:33,780 --> 00:02:38,550
+a nepovede se mu to, tak začne slevovat ze
+svých požadavků.
 
 32
-00:04:11,520 --> 00:04:16,140
-A to je to pěkné na tom životě, že já si něco řeknu,
+00:02:39,335 --> 00:02:40,210
+Asi jste to zažili.
 
 33
-00:04:16,320 --> 00:04:22,860
-ale v té chvíli je to totálně neuvěřitelné v podstatě a dosáhnu toho.
+00:02:44,275 --> 00:02:50,230
+Jenomže tyto kompromisy způsobují, že lidé
+a jejich cíle ztrácí hodnotu.
 
 34
-00:04:24,020 --> 00:04:30,460
-A já jsem strašně rád, že takových věcí můžu být součástí
+00:02:52,193 --> 00:02:57,020
+Proto mým úkolem je oživit cíle
+podnikatele,
 
 35
-00:04:30,460 --> 00:04:33,400
-a můžu v nich pomoct. Takže toto je druhý účel.
+00:02:57,560 --> 00:03:01,220
+nastavit takové, které jsou potřeba a
+pomoct si mu v tom,
 
 36
-00:04:34,300 --> 00:04:42,600
-Třetí účel je pomoci klientovi v tom, aby nesešel z cesty.
+00:03:01,400 --> 00:03:06,760
+aby těchto cílů dosáhl. Představte si
+jednu věc.
 
 37
-00:04:44,160 --> 00:04:47,220
-Víte, pokud můj klient získá sílu
+00:03:06,760 --> 00:03:08,040
+Přišel jsem za klientem.
 
 38
-00:04:47,220 --> 00:04:52,110
-a chce něčeho dosáhnout,
+00:03:11,340 --> 00:03:17,130
+On podnikal v staré, rozbité Unimobuňce.
 
 39
-00:04:52,330 --> 00:04:56,150
-to něco v budoucnu si nastaví a jde za tím,
+00:03:17,130 --> 00:03:20,830
+Jeho dílna byla v podstatě z větší části
+na dvoře
 
 40
-00:04:56,570 --> 00:04:59,930
-no tak ještě máme nějakou cestu, po které má jít.
+00:03:23,260 --> 00:03:29,060
+a tam se trápil s tím, jak věci udělat,
+uspořádat a
 
 41
-00:05:00,370 --> 00:05:04,290
-A ono se může stát, že on z té cesty začne
+00:03:29,060 --> 00:03:32,080
+hlavně na záchod, to měl hrozně daleko.
 
 42
-00:05:04,290 --> 00:05:06,970
-takhle nebo takhle uhýbat.
+00:03:34,720 --> 00:03:39,540
+Tento člověk mi řekl, že chce 7 milionů
+zisku ročně
 
 43
-00:05:09,180 --> 00:05:12,250
-Dám příklad, řeknu si,
+00:03:39,560 --> 00:03:42,700
+a že to chce dosáhnout.
 
 44
-00:05:12,590 --> 00:05:16,110
-budu každý den dělat deset řepů.
+00:03:46,875 --> 00:03:49,270
+Tohodle dosáhl. Dosáhl za pár let.
 
 45
-00:05:16,730 --> 00:05:23,070
-No a jeden den se špatně vyspím, možná proto, že jsem se koukal do dvou hodin
+00:03:51,240 --> 00:03:55,160
+Tu firmu vybudoval. Dneska je vlastníkem
+několika areálů,
 
 46
-00:05:23,070 --> 00:05:27,130
-nebo do tří do rána na televizi, nebo hrál hry, nebo já nevím, něco.
+00:03:55,480 --> 00:03:57,520
+jeho zisky jsou násobně větší.
 
 47
-00:05:27,630 --> 00:05:29,310
-No a druhej den se mi nechce.
+00:03:59,195 --> 00:04:03,560
+Ale on si řekl někde uprostřed Kopřiv,
 
 48
-00:05:30,900 --> 00:05:35,160
-No a ten třetí den už je to horší nastartovat.
+00:04:03,980 --> 00:04:08,900
+že vybuduje firmu, která bude dělat zisk 7
+milionů korun
 
 49
-00:05:35,900 --> 00:05:43,220
-No a za ty čtvrtej, páté já pak už zapomenu, že vůbec jsem vlastně nějakou cestu k tomu,
+00:04:09,000 --> 00:04:10,020
+a on toho dosáhl.
 
 50
-00:05:43,320 --> 00:05:45,400
-aby bylo moje tělo zdravější, měl.
+00:04:11,790 --> 00:04:16,140
+A to je to pěkné na tom životě, že já si
+něco řeknu,
 
 51
-00:05:47,590 --> 00:05:53,220
-Mým úkolem je udržet člověka v tom směru, který si přece vzal.
+00:04:16,520 --> 00:04:22,600
+ale v té chvíli je to totálně neuvěřitelné
+v podstatě a dosáhnu
 
 52
-00:05:53,900 --> 00:06:00,000
-A naučit ho, aby udržel celou tu bandu, která má tady tyhle myšlenky,
+00:04:22,600 --> 00:04:22,860
+toho.
 
 53
-00:06:00,060 --> 00:06:04,080
-že by se mohly někde odchýlit od stanoveného směru,
+00:04:24,290 --> 00:04:30,460
+A já jsem strašně rád, že takových věcí
+můžu být součástí
 
 54
-00:06:04,240 --> 00:06:08,780
-tak celou bandu udržel v tom směru. A to je další účel.
+00:04:30,500 --> 00:04:33,400
+a můžu v nich pomoct. Takže toto je druhý
+účel.
 
 55
-00:06:09,680 --> 00:06:15,620
-Takže tyto tři účely mají způsobit, že podnikatele jsou schopnější,
+00:04:34,440 --> 00:04:40,240
+Třetí účel je pomoci klientovi v
 
 56
-00:06:15,620 --> 00:06:24,000
-mají lepší cíle a umí k ním dojít i přes překážky, které je potkají.
+00:04:40,240 --> 00:04:42,600
+tom, aby nesešel z cesty.
 
 57
-00:06:24,320 --> 00:06:27,540
-Proto je tady Lightcom. Čau.
+00:04:44,750 --> 00:04:47,220
+Víte, pokud můj klient získá sílu
 
 58
-00:06:27,960 --> 00:06:32,060
-To je dobrá otázka, protože dělat práci jenom proto,
+00:04:48,400 --> 00:04:52,110
+a chce něčeho dosáhnout,
 
 59
-00:06:32,400 --> 00:06:36,560
-že ostatní z toho mají prospěch, to by nefungovalo.
+00:04:52,340 --> 00:04:56,150
+to něco v budoucnu si nastaví a jde za
+tím,
 
 60
-00:06:38,500 --> 00:06:43,780
-Nejvíc, nejvíc na tom pro mě, když teda budu se na to dívat
+00:04:56,615 --> 00:04:59,930
+no tak ještě máme nějakou cestu, po které
+má jít.
 
 61
-00:06:43,780 --> 00:06:47,060
-z toho svého hlediska, z toho sobeckého hlediska je,
+00:05:00,460 --> 00:05:04,290
+A ono se může stát, že on z té cesty začne
 
 62
-00:06:47,480 --> 00:06:49,840
-že mi to obrovským způsobem nabíjí.
+00:05:04,695 --> 00:05:06,970
+takhle nebo takhle uhýbat.
 
 63
-00:06:50,260 --> 00:06:53,540
-Mně je 53 roku a když dělám tuto práci,
+00:05:09,425 --> 00:05:12,250
+Dám příklad, řeknu si,
 
 64
-00:06:53,800 --> 00:06:56,920
-já jsem nezažil únavu. Ale víte proč?
+00:05:12,670 --> 00:05:16,110
+budu každý den dělat deset řepů.
 
 65
-00:06:57,260 --> 00:06:59,880
-No protože já každý den se svými klienty
+00:05:16,810 --> 00:05:22,670
+No a jeden den se špatně vyspím, možná
+proto, že jsem se koukal do dvou
 
 66
-00:06:59,880 --> 00:07:04,840
-dosáhnu nějakých výsledků. A pokud se naučíte
+00:05:22,670 --> 00:05:23,070
+hodin
 
 67
+00:05:23,210 --> 00:05:27,130
+nebo do tří do rána na televizi, nebo hrál
+hry, nebo já nevím, něco.
+
+68
+00:05:27,750 --> 00:05:29,310
+No a druhej den se mi nechce.
+
+69
+00:05:31,115 --> 00:05:35,160
+No a ten třetí den už je to horší
+nastartovat.
+
+70
+00:05:36,165 --> 00:05:42,270
+No a za ty čtvrtej, páté já pak už
+zapomenu, že vůbec jsem vlastně nějakou
+
+71
+00:05:42,270 --> 00:05:43,220
+cestu k tomu,
+
+72
+00:05:43,350 --> 00:05:45,400
+aby bylo moje tělo zdravější, měl.
+
+73
+00:05:47,755 --> 00:05:53,220
+Mým úkolem je udržet člověka v tom směru,
+který si přece vzal.
+
+74
+00:05:54,220 --> 00:06:00,000
+A naučit ho, aby udržel celou tu bandu,
+která má tady tyhle myšlenky,
+
+75
+00:06:00,110 --> 00:06:04,080
+že by se mohly někde odchýlit od
+stanoveného směru,
+
+76
+00:06:04,310 --> 00:06:06,700
+tak celou bandu udržel v tom směru.
+
+77
+00:06:06,700 --> 00:06:08,780
+A to je další účel.
+
+78
+00:06:09,760 --> 00:06:15,620
+Takže tyto tři účely mají způsobit, že
+podnikatele jsou schopnější,
+
+79
+00:06:16,120 --> 00:06:22,000
+mají lepší cíle a umí k ním dojít i přes
+
+80
+00:06:22,000 --> 00:06:24,000
+překážky, které je potkají.
+
+81
+00:06:24,480 --> 00:06:27,540
+Proto je tady Litecom. Čau.
+
+82
+00:06:28,360 --> 00:06:32,060
+To je dobrá otázka, protože dělat práci
+jenom proto,
+
+83
+00:06:32,560 --> 00:06:36,560
+že ostatní z toho mají prospěch, to by
+nefungovalo.
+
+84
+00:06:38,690 --> 00:06:43,780
+Nejvíc, nejvíc na tom pro mě, když teda
+budu se na to dívat
+
+85
+00:06:43,860 --> 00:06:47,060
+z toho svého hlediska, z toho sobeckého
+hlediska je,
+
+86
+00:06:47,520 --> 00:06:49,840
+že mi to obrovským způsobem nabíjí.
+
+87
+00:06:50,333 --> 00:06:53,540
+Mně je 53 roku a když dělám tuto práci,
+
+88
+00:06:54,200 --> 00:06:56,920
+já jsem nezažil únavu. Ale víte proč?
+
+89
+00:06:57,330 --> 00:06:59,880
+No protože já každý den se svými klienty
+
+90
+00:06:59,920 --> 00:07:04,840
+dosáhnu nějakých výsledků. A pokud se
+naučíte
+
+91
 00:07:04,840 --> 00:07:07,340
 dosahovat výsledky se svými lidmi,
 
-68
-00:07:07,840 --> 00:07:11,550
-tak uvidíte, že únava v podstatě neexistuje.
+92
+00:07:07,940 --> 00:07:11,550
+tak uvidíte, že únava v podstatě
+neexistuje.
