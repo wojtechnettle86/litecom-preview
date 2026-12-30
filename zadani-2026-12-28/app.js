@@ -38,8 +38,8 @@ const tests = [
 ];
 const refs = [
  ['KPK Autoopravna','Martin Práchynský','Téměř dvojnásobný výkon při stejném počtu lidí.','12640-martin-prachynsky','rizeni','martin-prachynsky.webp'],
- ['HUNGARO WINE','Robert Filiczký','Jasnější odpovědnosti a fungující finanční i pracovní plánování.','9135-robert-filiczky','vedeni',''],
- ['TANKER','Pavel Pinter','20 → 65 mil. Kč v obratu','10626-pavel-pinter','obchod',''],
+ ['HUNGARO WINE','Robert Filiczký','Jasnější odpovědnosti a fungující finanční i pracovní plánování.','9135-robert-filiczky','vedeni','assets/reference-hungaro.webp'],
+ ['TANKER','Pavel Pinter','20 → 65 mil. Kč v obratu','10626-pavel-pinter','obchod','assets/reference-tanker.webp'],
  ['Kovovýroba Kaván','Jiří Kaván','Rekordní zisk v roce 2025 a více prostoru mimo práci.','12614-jiri-kavan','rozvoj','jiri-kavan.png'],
  ['AUTOGARD','Milan Plhák','+12 % tržeb meziročně','12612-milan-plhak','predani','milan-plhak.webp'],
  ['Briol','Hana Havranová','Zisk vyšší řádově o 10 %','12680-hana-havranova','predani','hana-havranova.webp']
@@ -63,8 +63,8 @@ const context=services.find(s=>s[0]===page);
 const relatedRefs={'rizeni-a-organizace-firmy':[0],'vedeni-lidi-a-komunikace':[1],'obchod-a-ziskovost':[2],'rozvoj-firmy':[3],'predani-firmy':[4,5]};
 function refCard(r,home=false){
  const notes={TANKER:'Přibližný obrat v roce 2018 a 2024. Tým se přitom rozšířil z 8 na 10 lidí.',AUTOGARD:'Připravil firmu na předání synům a získal více času i klidu.',Briol:'Získala systém plánování, větší jistotu v řízení a upravila cenotvorbu i obchod.'};
- const media=r[5]?`<img class="reference-card-media" src="${r[5]}" alt="Fotografie z původní reference ${esc(r[0])}" loading="lazy">`:`<div class="placeholder-visual reference-card-media reference-card-media-text" aria-hidden="true"><span>${esc(r[0])}</span></div>`;
- return `<article class="placeholder-card real-reference-card" data-category="${r[4]}">${media}<div class="placeholder-body"><p class="client-company">${esc(r[0])} · ${esc(r[1])}</p><h3>${esc(r[2])}</h3>${home?`<p>${esc(notes[r[0]]||'')}</p>`:''}${sourceLink('case-study/'+r[3],'Přečíst příběh')}</div></article>`;
+ const media=r[5]?`<img class="reference-card-media${r[0]==='TANKER'?' reference-card-contain':''}" src="${r[5]}" alt="Fotografie z původní reference ${esc(r[0])}" loading="lazy">`:`<div class="placeholder-visual reference-card-media reference-card-media-text" aria-hidden="true"><span>${esc(r[0])}</span></div>`;
+ return `<article class="placeholder-card real-reference-card" data-category="${r[4]}">${media}<div class="placeholder-body">${home?'':`<p class="client-company">${esc(r[0])} · ${esc(r[1])}</p>`}<h3>${esc(r[2])}</h3>${home?`<p>${esc(notes[r[0]]||'')}</p>`:''}${sourceLink('case-study/'+r[3],'Přečíst příběh')}</div></article>`;
 }
 function teamCards(){
  const people=[['Josef Orálek','Zakladatel a konzultant','tym-josef.webp','602555088','602 555 088','josef.oralek@litecom.cz'],['Michaela Orálková','Konzultantka a obchodní zástupkyně','tym-portret-13.webp','602578947','602 578 947','obchod@litecom.cz'],['Sophie Musilová','Finance a personalistika','tym-portret-11.webp','725791210','725 791 210','finance@litecom.cz'],['Petr Musil','Marketing a PR','tym-petr.webp','777511208','777 511 208','marketing@litecom.cz'],['Christos Busios','Obchodní zástupce a kontakt pro komunikační tréninky','tym-portret-4.webp','776779399','776 779 399','komunikace@litecom.cz']];
@@ -81,11 +81,9 @@ function testCards(items,home=false){
   'test-obchodnika':'Jak přistupujete k prodeji, odmítnutí a získávání obchodních příležitostí?',
   'test-finance':'Zamyslete se nad vlastní schopností vytvářet a řídit finanční výsledky podnikání.'
  };
- return `<div class="test-grid">${items.map(t=>`<article class="test-card"><h3>${esc(t[1])}</h3><p>${esc(home?t[2]:descriptions[t[0]])}</p>${!home&&t[3]?`<p class="form-note">${esc(t[3])}</p>`:''}${a(t[0],t[0]==='chyby-vlastniku-firem'?'Získat přehled':'Spustit test')}</article>`).join('')}</div>`;
+ return `<div class="test-grid">${items.map(t=>`<article class="test-card">${home?photo({'test-majitele':'testy','test-vedouciho-pracovnika':'test-samostatnosti','chyby-vlastniku-firem':'test-obchodnika'}[t[0]],'','test-card-image'):''}<h3>${esc(t[1])}</h3><p>${esc(home?t[2]:descriptions[t[0]])}</p>${!home&&t[3]?`<p class="form-note">${esc(t[3])}</p>`:''}${a(t[0],t[0]==='chyby-vlastniku-firem'?'Získat přehled':'Spustit test')}</article>`).join('')}</div>`;
 }
-function serviceCards(problem=false){
- return `<div class="topics zadani-topics">${services.map((s,i)=>`<a class="topic" href="${esc(url(s[0]))}"><span class="number">0${i+1}</span><h3>${esc(s[problem?2:1])}</h3><p>${esc(problem?s[3]:serviceDescriptions[i])}</p>${problem?'':`<p><span class="text-link">${['Zlepšit řízení firmy','Zlepšit vedení lidí','Zlepšit obchod a ziskovost','Naplánovat další kroky'][i]}</span></p>`}<span class="arrow" aria-hidden="true">↗</span></a>`).join('')}</div>`;
-}
+function serviceCards(problem=false){return reviewServiceCards(problem);}
 const videoConfig={postup:{poster:'01_jak_pracujeme',title:'Jak pracujeme',duration:'5:37',src:'assets/video/01_jak_pracujeme.mp4'},diagnostika:{poster:'02_uvodni_sluzba',title:'Proč začínáme diagnostikou',duration:'1:51',src:'assets/video/02_uvodni_sluzba.mp4'},pepa:{poster:'03_pepa_pribeh',title:'Proč jsem založil Litecom',duration:'2:38',src:'assets/video/03_pepa_pribeh.mp4'},ucel:{poster:'04_ucely_litecomu',title:'Proč Litecom existuje',duration:'7:18',src:'assets/video/04_ucely_litecomu.mp4'}};
 Object.assign(videoConfig,window.LITECOM_VIDEOS||{});
 function video(key){const v=videoConfig[key];return `<figure class="video-block" style="margin:0"><div class="video-poster"><img src="assets/video_postery/${v.poster}.jpg" width="1280" height="720" alt="Náhled videa ${esc(v.title)}" loading="lazy">${v.src?`<button class="play" type="button" data-video="${key}" aria-label="Přehrát: ${esc(v.title)}">▶</button>`:''}</div><figcaption class="video-caption">${esc(v.title)} <small>· ${v.duration}</small></figcaption>${v.src?'':'<p class="video-note">Náhled · webové video bude doplněno.</p>'}</figure>`;}
@@ -96,12 +94,12 @@ function form(kind='consultation'){
 function home(){
  const variant=params.get('hero')==='b'?'b':'a';
  const steps=[['Zmapujeme situaci.','Podíváme se na vaši firmu s nadhledem.'],['Najdeme příčinu.','Oddělíme skutečný problém od jeho následků.'],['Pracujeme na změně.','Společně se pustíme do nápravy.'],['Trénujeme.','Rozvíjíme schopnosti potřebné pro každodenní řízení.']];
- return `<section class="hero-photo" aria-label="Litecom — úvod"><img class="hero-photo-image" src="assets/hero-${variant}-1600.webp" srcset="assets/hero-${variant}-800.webp 800w, assets/hero-${variant}-1600.webp 1600w, assets/hero-${variant}-2200.webp 2200w" sizes="(max-width:800px) 100vw, 74vw" alt="${variant==='a'?'Josef Orálek u pracovního stolu.':'Josef Orálek s otevřenými pažemi u pracovního stolu.'}" width="2200" height="1360" fetchpriority="high"><div class="hero-photo-shade" aria-hidden="true"></div><div class="wrap hero-photo-content"><h1>Ať vaše <span>firma</span> funguje.<br>I když nejste u všeho.</h1><p>Pomáháme majitelům firem najít, co brzdí jejich podnikání, a zlepšit řízení firmy, vedení lidí i obchod. Abyste měli prostor na rozvoj, ne jen na řešení problémů.</p><div class="hero-photo-actions">${a('kontakt',primary)}${a('reference','Příběhy klientů','text-link')}</div></div></section>`+
- `<section class="homepage-stats zadani-stats" aria-label="Litecom v číslech"><div class="wrap"><dl class="stats-grid">${[['16','let zkušeností'],['857','revitalizovaných firem'],['95 %','spokojených klientů'],['3 933','konzultací']].map(s=>`<div><dt>${s[1]}</dt><dd>${s[0]}</dd></div>`).join('')}</dl><p class="stats-date">Výsledky Litecomu k 30. 11. 2026.</p></div></section>`+
- section('Poznáváte svoji firmu?',serviceCards(true)+`<div class="more-ref">${a('s-cim-pomahame','S čím vám pomůžeme','text-link')}</div>`,'paper')+
- `<section class="wrap section process-layout"><div class="process-intro"><h2>Rady jsou začátek.<br>Změna je cíl.</h2><p class="lead">Pomůžeme vám najít skutečnou příčinu a osvojit si dovednosti, díky kterým změnu zvládnete i udržíte.</p>${a('jak-pracujeme','Jak probíhá spolupráce','text-link')}<div class="zadani-video-small">${video('postup')}</div></div><div class="steps">${steps.map((s,i)=>`<div class="step"><span>0${i+1}</span><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join('')}</div></section>`+
+ return `<section class="hero-photo" aria-label="Litecom — úvod"><img class="hero-photo-image" src="assets/hero-${variant}-1600.webp" srcset="assets/hero-${variant}-800.webp 800w, assets/hero-${variant}-1600.webp 1600w, assets/hero-${variant}-2200.webp 2200w" sizes="(max-width:800px) 100vw, 74vw" alt="${variant==='a'?'Josef Orálek u pracovního stolu.':'Josef Orálek s otevřenými pažemi u pracovního stolu.'}" width="2200" height="1360" fetchpriority="high"><div class="hero-photo-shade" aria-hidden="true"></div><div class="wrap hero-photo-content"><h1>Ať vaše <span>firma</span> funguje.<br>I když nejste u všeho.</h1><p>Pomáháme majitelům firem najít, co brzdí jejich podnikání, a <strong>zlepšit řízení firmy</strong>, vedení lidí i obchod. Abyste měli prostor na rozvoj, ne jen na řešení problémů.</p><div class="hero-photo-actions">${a('kontakt',primary)}${a('reference','Příběhy klientů','text-link')}</div></div></section>`+
+ `<section class="homepage-stats zadani-stats" aria-label="Litecom v číslech"><div class="wrap"><dl class="stats-grid">${[['16','let zkušeností'],['857','revitalizovaných firem'],['95 %','spokojených klientů'],['3 933','konzultací']].map(s=>`<div><dt>${s[1]}</dt><dd>${s[0]}</dd></div>`).join('')}</dl></div></section>`+
+ section('Poznáváte svoji firmu?',serviceCards(true)+`<div class="more-ref">${a('s-cim-pomahame','S čím vám pomůžeme','button review-emphasis')}</div>`,'paper')+
+ `<section class="wrap section process-layout"><div class="process-intro"><h2>Rady jsou začátek.<br>Změna je cíl.</h2><p class="lead">Pomůžeme vám najít skutečnou příčinu a osvojit si dovednosti, díky kterým změnu zvládnete i udržíte.</p><div class="zadani-video-small">${video('postup')}</div></div><div class="steps">${steps.map((s,i)=>`<div class="step"><span>0${i+1}</span><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join('')}</div><div class="center-action">${a('jak-pracujeme','Jak probíhá spolupráce','button review-emphasis')}</div></section>`+
  `<section class="homepage-stories"><div class="section" id="pribehy"><div class="wrap"><div class="section-heading"><h2>Co se podařilo našim klientům.</h2></div><div class="reference-grid homepage-reference-grid">${[refs[2],refs[4],refs[5]].map(r=>refCard(r,true)).join('')}</div><div class="more-ref">${a('reference','Další příběhy klientů','button')}</div></div></div></section>`+
- `<section class="section"><div class="wrap about-grid"><div class="about-copy"><h2>Začněme tím, co právě řešíte.</h2><p class="lead">Povíte nám, co se ve vaší firmě děje a co chcete změnit. Společně probereme vaši situaci a domluvíme se, jaký další krok má smysl.</p>${a('kontakt',primary)}</div><div>${video('diagnostika')}<p class="form-note">Video vysvětluje případnou navazující diagnostickou službu. První konzultace je samostatný krok.</p></div></div></section>`+
+ `<section class="section home-consultation"><img class="consultation-background" src="assets/hero-${variant}-1600.webp" alt="" loading="lazy"><div class="wrap"><h2>Začněme tím, co právě řešíte.</h2><p class="lead">Povíte nám, co se ve vaší firmě děje a co chcete změnit. Společně probereme vaši situaci a domluvíme se, jaký další krok má smysl.</p><div class="consultation-video">${video('diagnostika')}</div><p class="form-note">Video vysvětluje případnou navazující diagnostickou službu. První konzultace je samostatný krok.</p><div class="center-action">${a('kontakt',primary)}</div></div></section>`+
  `<section class="paper section"><div class="wrap about-grid"><div>${video('pepa')}</div><div class="about-copy"><h2>Pepa Orálek ví, jaké to je být na vašem místě.</h2><p class="lead">Sám zažil období, kdy mu podnikání přerůstalo přes hlavu. Našel cestu ven a dnes se svým týmem pomáhá ostatním majitelům zvládat jejich vlastní výzvy.</p>${a('o-litecomu','Poznat Pepu a jeho tým','text-link')}</div></div></section>`+
  `<section class="wrap section homepage-tests"><div class="section-heading tests-intro"><h2>Zjistěte, kde máte prostor ke zlepšení.</h2></div>${testCards([tests[0],tests[2],tests[7]],true)}<div class="more-ref">${a('testy','Všechny testy','text-link')}</div></section>`+
  section('',`<div class="two-column"><div><h2>Co byste chtěli ve své firmě změnit?</h2><p class="lead">Udělejte první krok. Ozvěte se nám a probereme, co potřebujete.</p>${photo('spoluprace','Tým Litecomu při práci u stolu','contact-portrait')}<p>Nebo zavolejte: <a class="text-link" href="tel:+420602578947">602 578 947</a></p></div>${form()}</div>`,'paper');
@@ -131,11 +129,12 @@ function workshopPage(){return intro('Workshopy a tréninky','Workshopy Litecomu
 function detail(){
  const d=content[page];if(!d)return intro('Stránka nenalezena','Tudy cesta nevede.')+section('',a('uvod','Zpět na úvod'));
  const existing={'jak-pracujeme':originalProcessPage,'o-litecomu':originalAboutPage,'tréninky':originalTrainingPage,kariera:originalCareerPage,kontakty:originalContactsPage};
+ if(context)return reviewServicePage();
  if(existing[page])return existing[page]();
  const test=tests.find(t=>t[0]===page),first=d.blocks.find(b=>b.type==='paragraph');
- let head=intro(test?test[1]:context?context[1]:page==='kontakt'?primary:page==='komunikacni-trenink'?'Komunikační trénink':d.title,d.title,first?.text||'');
+ let head=intro(page==='s-cim-pomahame'?'S čím pomáháme':test?test[1]:context?context[1]:page==='kontakt'?primary:page==='komunikacni-trenink'?'Komunikační trénink':d.title,d.title,first?.text||'');
  if(page==='kontakt')return head+section('',`<div class="two-column"><div><h2>Na druhé straně jsou lidé.</h2>${photo('spoluprace','Tým Litecomu při společné práci','contact-portrait')}${params.get('tema')?`<p class="form-note">Téma: ${esc(content[params.get('tema')]?.title||'Vaše situace ve firmě')}</p>`:''}<a class="text-link" href="tel:+420602578947">602 578 947</a></div>${form()}</div>`);
- if(page==='s-cim-pomahame')return head+section('',serviceCards()+photo('spoluprace','Praktická spolupráce týmu Litecomu u stolu'))+consultation('Nemusíte mít všechno vyřešené, abyste mohli začít.','Probereme, co je právě teď pro vás nejdůležitější.');
+ if(page==='s-cim-pomahame')return head+section('',serviceCards())+consultation('Nemusíte mít všechno vyřešené, abyste mohli začít.','Probereme, co je právě teď pro vás nejdůležitější.');
  if(page==='testy')return head+section('Vlastník a fungování firmy',testCards([tests[0],tests[1],tests[5],tests[7]]))+section('Vedení lidí',testCards([tests[2],tests[4]]))+section('Obchod a finance',testCards([tests[3],tests[6]])+testAccent('testy'))+consultation('Chcete svá zjištění probrat?','Test je pomůcka k zamyšlení. Pokud se chcete podívat na konkrétní situaci ve své firmě, domluvte si konzultaci.');
  if(page==='reference')return head+section('',`<div class="filters" role="group" aria-label="Filtrovat příběhy">${[['vse','Vše'],['rizeni','Řízení a organizace'],['vedeni','Vedení lidí a komunikace'],['obchod','Obchod a ziskovost'],['rozvoj','Rozvoj a předávání']].map(([key,label])=>`<button class="filter" data-filter="${key}" aria-pressed="false">${label}</button>`).join('')}${sourceLink('videoreference','Videoreference')}</div><div class="reference-grid">${refs.map(r=>refCard(r)).join('')}</div>`)+consultation('Řešíte podobnou situaci?','Rádi se s vámi podíváme na to, co je potřeba změnit právě ve vaší firmě.');
  if(page==='tréninky')return head+section('',`<div class="training-grid"><article class="training"><h3>Komunikační tréninky</h3><p>Jasná komunikace, vedení lidí, náročné rozhovory a schopnost stát si za svými rozhodnutími.</p>${a('komunikacni-trenink','Poznat komunikační trénink','text-link')}</article><article class="training"><h3>Workshopy pro majitele a vedoucí</h3><p>Konkrétní témata z řízení firmy, organizace práce, obchodu a vedení lidí.</p><p>Aktuální termíny rádi upřesníme.</p>${a('komunikacni-trenink','Zeptat se na možnosti tréninku','text-link')}</article></div>`);
@@ -213,6 +212,27 @@ function originalCareerPage(){
 function originalContactsPage(){
  return `${approvedIntro('kontakty','Kontakty')}<section class="wrap section" style="padding-top:20px"><div class="business-contacts"><article class="business-contact"><h2>Michaela Orálková</h2><p>Konzultace a první kontakt</p><a class="text-link" href="tel:+420602578947">602 578 947 <span>↗</span></a><a class="business-email" href="mailto:obchod@litecom.cz">obchod@litecom.cz</a></article><article class="business-contact"><h2>Christos Busios</h2><p>Komunikační tréninky a obchod</p><a class="text-link" href="tel:+420776779399">776 779 399 <span>↗</span></a><a class="business-email" href="mailto:komunikace@litecom.cz">komunikace@litecom.cz</a></article><article class="business-contact"><h2>Josef Orálek</h2><p>Zakladatel a konzultant</p><a class="text-link" href="tel:+420602555088">602 555 088 <span>↗</span></a><a class="business-email" href="mailto:josef.oralek@litecom.cz">josef.oralek@litecom.cz</a></article></div>${photo('kontakty','Telefonování v kanceláři Litecomu')}<div class="company-contact"><h2>Litecom s.r.o.</h2><p>Kopaniny 47<br>664 41 Popůvky u Brna</p><p>IČO 28533909<br>DIČ CZ28533909</p></div><div class="company-contact"><h2>Další kontakty / tým</h2><p>Finance a fakturace: <a href="mailto:finance@litecom.cz">finance@litecom.cz</a><br>Marketing a PR: <a href="mailto:marketing@litecom.cz">marketing@litecom.cz</a></p><p>Kariéra: <a href="mailto:kariera@litecom.cz">kariera@litecom.cz</a></p></div><p>${a('kontakt',primary)}</p></section>`;
 }
+// Explicitly authorised changes from Web litecom-pripominky-k-v01.docx.
+function reviewServiceCards(problem=false,exclude=''){
+ return `<div class="topics zadani-topics review-photo-topics${exclude?' review-related-topics':''}">${services.filter(s=>s[0]!==exclude).map(s=>{
+  const i=services.indexOf(s);return `<a class="topic" href="${esc(url(s[0]))}">${photo(s[4],['Tým Litecomu při jednání','Rozhovor kolegů v kanceláři','Josef Orálek u flipchartu','Pracovní spolupráce kolegů'][i],'topic-image')}<div class="topic-copy"><h3>${esc(s[problem?2:1])}</h3><p>${esc(problem?s[3]:serviceDescriptions[i])}</p>${problem?'':`<span class="text-link">${['Zlepšit řízení firmy','Zlepšit vedení lidí','Zlepšit obchod a ziskovost','Naplánovat další kroky'][i]}</span>`}</div></a>`;
+ }).join('')}</div>`;
+}
+function reviewServicePage(){
+ const d=content[page],groups=[];
+ for(const b of d.blocks){if(b.type==='heading')groups.push([b]);else if(groups.length)groups.at(-1).push(b);}
+ const [situations,method]=groups,r=refs[relatedRefs[page][0]];
+ const story=d.blocks.find(b=>b.type==='paragraph'&&b.text.startsWith(r[1]))?.text||'';
+ const testIds={'rizeni-a-organizace-firmy':[1],'vedeni-lidi-a-komunikace':[4],'obchod-a-ziskovost':[3,6],'rozvoj-firmy':[]}[page];
+ const testsHtml=testIds.map(i=>`<article class="test-card"><p>${esc(tests[i][2])}</p>${a(tests[i][0],tests[i][1])}</article>`).join('');
+ const next=page==='vedeni-lidi-a-komunikace'?`<p>${a('komunikacni-trenink','Poznat komunikační trénink','text-link')}</p>`:'';
+ const handover=page==='rozvoj-firmy'?section('',`<div class="two-column"><h2>Uvažujete o předání firmy?</h2><div class="detail-copy">${blocks({blocks:groups.find(g=>g[0].text==='Uvažujete o předání firmy?').slice(1).filter(b=>b.text!==primary)})}</div></div>`,'paper'):'';
+ return intro(context[1],d.title,d.blocks.find(b=>b.type==='paragraph').text).replace('class="wrap page-intro"','class="wrap page-intro review-service-intro"')+
+ `<section class="section review-service-first"><div class="wrap"><div class="about-grid"><div class="about-copy">${blocks({blocks:situations})}</div>${photo(context[4],['Tým Litecomu při jednání','Rozhovor kolegů v kanceláři','Josef Orálek u flipchartu','Pracovní spolupráce kolegů'][services.indexOf(context)],'detail-photo')}</div><div class="center-action">${a('kontakt',primary,'button',page)}</div></div></section>`+
+ `<section class="section paper detail-section"><div class="wrap two-column"><h2>${esc(method[0].text)}</h2><div class="detail-copy">${blocks({blocks:method.slice(1)})}</div></div></section>`+
+ `<section class="section review-service-case"><div class="wrap"><div class="section-heading"><h2>Jak může změna vypadat v praxi.</h2></div><p class="lead case-summary">${esc(story)}</p><div class="about-grid"><img class="case-study-photo" src="${esc(r[5])}" alt="${r[0]==='TANKER'?'Vozidlo TANKER z reference Pavla Pintera':`Fotografie z reference ${esc(r[1])}`}" loading="lazy"><div class="case-actions">${sourceLink('case-study/'+r[3],'Přečíst příběh')}<div class="case-tests">${testsHtml}</div>${next}</div></div></div></section>`+
+ handover+consultation()+section('Co potřebujete ve své firmě změnit?',reviewServiceCards(false,page));
+}
 
 nav();
 main.innerHTML=page==='uvod'?home():page==='workshop'?workshopPage():page==='pribeh'?storyPage():detail();
@@ -225,10 +245,14 @@ const debug=window.litecomDebugEvents=[];
 function track(event,extra={}) {debug.push({event,page,...extra});}
 track('page_view');
 const toggle=document.querySelector('.menu-toggle'),navigation=document.querySelector('nav');
-toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));navigation.classList.toggle('open',open);});
+toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));navigation.classList.toggle('open',open);if(open)openCurrentSubmenu();});
+function openCurrentSubmenu(){
+ const current=[...document.querySelectorAll('.nav-dropdown')].find(d=>d.querySelector('a[aria-current="page"]'));
+ if(!current)return;const b=current.querySelector('.submenu-toggle');b.setAttribute('aria-expanded','true');document.getElementById(b.getAttribute('aria-controls')).hidden=false;current.classList.add('is-open');
+}
 function closeMenus(){document.querySelectorAll('.nav-dropdown .submenu-toggle').forEach(b=>{b.setAttribute('aria-expanded','false');document.getElementById(b.getAttribute('aria-controls')).hidden=true;b.closest('.nav-dropdown').classList.remove('is-open');});}
 document.querySelectorAll('.nav-dropdown .submenu-toggle').forEach(b=>b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')!=='true';closeMenus();b.setAttribute('aria-expanded',String(open));document.getElementById(b.getAttribute('aria-controls')).hidden=!open;b.closest('.nav-dropdown').classList.toggle('is-open',open);}));
-document.addEventListener('click',e=>{if(!e.target.closest('.nav-dropdown'))closeMenus();});
+document.addEventListener('click',e=>{if(!e.target.closest('.nav-dropdown,.menu-toggle'))closeMenus();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const active=document.querySelector('.nav-dropdown .submenu-toggle[aria-expanded=true]');closeMenus();if(active)active.focus();else{navigation.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.focus();}}});
 document.querySelectorAll('a[href^="tel:"]').forEach(el=>el.addEventListener('click',()=>track('phone_click')));
 document.querySelectorAll('[data-test-link]').forEach(el=>el.addEventListener('click',()=>track('test_external_open',{test:page})));
@@ -272,3 +296,23 @@ document.querySelectorAll('.nav-dropdown').forEach(dropdown=>{
  dropdown.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&matchMedia('(min-width:1351px)').matches&&!header.classList.contains('zadani-menu-collapsed')){const b=dropdown.querySelector('.submenu-toggle');if(b.getAttribute('aria-expanded')!=='true')b.click();}});
  dropdown.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!dropdown.contains(document.activeElement)&&matchMedia('(min-width:1351px)').matches&&!header.classList.contains('zadani-menu-collapsed'))closeMenus();});
 });
+
+// Review v01: action hierarchy, sticky navigation, return to top and section headings.
+document.querySelectorAll('.button,.text-link,.nav-contact,.newsletter-form button,.header-phone,.footer-top>a:last-child').forEach(action=>{
+ action.querySelectorAll('span').forEach(span=>{if(span.textContent.trim()==='↗')span.remove();});
+ const walker=document.createTreeWalker(action,NodeFilter.SHOW_TEXT);let node;
+ while(node=walker.nextNode())node.textContent=node.textContent.replace(/↗/g,'');
+ if(action.matches('a')&&new URL(action.href,location.href).searchParams.get('stranka')==='kontakt')action.classList.add('primary-cta');
+});
+document.querySelectorAll('.contact-form button[type="submit"]').forEach(b=>b.classList.add('primary-cta'));
+const updateHeaderHeight=()=>document.documentElement.style.setProperty('--review-header-height',`${header.getBoundingClientRect().height}px`);
+new ResizeObserver(updateHeaderHeight).observe(header);updateHeaderHeight();
+document.body.id='top';
+const backTop=document.createElement('button');backTop.type='button';backTop.className='back-to-top';backTop.textContent='Nahoru';backTop.setAttribute('aria-label','Zpět na začátek stránky');backTop.hidden=true;document.body.append(backTop);
+const updateBackTop=()=>backTop.hidden=scrollY<600;addEventListener('scroll',updateBackTop,{passive:true});updateBackTop();
+backTop.addEventListener('click',()=>{window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});document.querySelector('.brand').focus({preventScroll:true});});
+if(page==='uvod'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const headings=[...main.querySelectorAll('h2')];
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-revealed');observer.unobserve(entry.target);}}),{threshold:.12});
+ headings.forEach(h=>{h.classList.add('reveal-heading');observer.observe(h);});
+}

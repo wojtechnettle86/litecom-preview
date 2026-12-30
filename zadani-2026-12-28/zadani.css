@@ -82,3 +82,49 @@ body{font-family:"Nunito Local",Nunito,Arial,sans-serif}
 /* Detail pages use the same about-grid/two-column components as the homepage. */
 .real-reference-card>.reference-card-media{object-position:center top}.detail-single-reference,.detail-related .test-grid{grid-template-columns:1fr}.detail-two-references{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:520px){.detail-two-references{grid-template-columns:1fr}}
 .detail-photo{width:100%;height:auto;display:block}.detail-copy{max-width:760px}.detail-copy li,.detail-section li{line-height:1.65;margin-bottom:12px}.detail-copy .zadani-action{margin-top:24px}.detail-test-layout{grid-template-columns:minmax(0,1fr) minmax(0,.45fr)}.detail-test-layout .zadani-test-accent{justify-self:end;width:100%}.zadani-test-accent.zadani-test-photo{max-width:320px}@media(max-width:800px){.detail-test-layout{grid-template-columns:1fr}.detail-test-layout .zadani-test-accent{justify-self:start}}
+/* Client review v01: authorised visual changes, layered over the original design. */
+html{scroll-padding-top:calc(var(--review-header-height,90px) + 20px)}
+.header{position:sticky;top:0;z-index:40}
+.button,.text-link,.nav-contact,.newsletter-form button,.header-phone,.menu-toggle,.filter,.team-phone{text-transform:uppercase}
+.button,.text-link,.nav-contact,.newsletter-form button{border:2px solid transparent;text-align:center;justify-content:center;white-space:normal;overflow-wrap:anywhere}
+.primary-cta,.button.review-emphasis{background:var(--yellow)!important;color:var(--navy)!important;border-color:var(--navy)!important}
+.center-action,.homepage-tests .more-ref,main>.section.paper>.wrap>.more-ref{display:flex;justify-content:center;margin-top:30px;text-align:center}
+.topics.review-photo-topics .topic{padding:0;overflow:hidden;justify-content:flex-start}
+.review-photo-topics .topic-image{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center top}
+.review-photo-topics .topic-copy{padding:26px;display:flex;flex-direction:column;flex:1}
+.topics.review-photo-topics .topic h3{margin:0 0 16px;min-height:2.6em}
+.review-photo-topics .topic .text-link{margin-top:24px}
+.review-photo-topics.review-related-topics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.homepage-tests .test-card-image{height:170px;width:100%;object-fit:contain;object-position:center bottom;margin-bottom:24px}
+.homepage-tests .test-card{display:flex;flex-direction:column;align-items:flex-start}
+.homepage-tests .test-card .button{margin-top:auto;align-self:center}
+.process-intro .zadani-video-small{max-width:none;width:100%;margin-top:24px}
+.homepage-reference-grid .placeholder-body{align-items:center;text-align:center}
+.homepage-reference-grid .placeholder-body .text-link{align-self:center}
+.home-consultation{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);color:#fff;text-align:center}
+.home-consultation:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#063b6df5,#063b6dbd);z-index:-1}
+.consultation-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.home-consultation h2{font-size:clamp(32px,3.3vw,48px);max-width:none}
+.home-consultation .lead{max-width:900px;margin:0 auto 32px;color:#e3edf5}
+.consultation-video{max-width:900px;margin:auto}
+.home-consultation .form-note{color:#e3edf5;margin:18px auto 0;max-width:900px}
+.review-service-intro .lead{max-width:none}
+.review-service-first .about-copy li{line-height:1.65;margin-bottom:12px}
+.case-summary{max-width:1100px;margin-bottom:40px}
+.case-study-photo{width:100%;max-height:600px;object-fit:contain;object-position:center top}
+.case-actions>.text-link{display:flex;width:fit-content;margin:0 auto 28px}
+.case-tests{display:grid;gap:24px}.case-tests:empty{display:none}
+.case-tests .test-card .button{display:flex;width:fit-content;margin:20px auto 0}
+.back-to-top{position:fixed;right:24px;bottom:24px;z-index:39;padding:13px 20px;border:2px solid var(--navy);border-radius:5px;background:var(--yellow);color:var(--navy);font-size:14px;font-weight:900;text-transform:uppercase;box-shadow:0 4px 18px #063b6d22}
+.reveal-heading{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s ease}
+.reveal-heading.is-revealed{opacity:1;transform:none}
+@media(min-width:1100px){.home-consultation h2{white-space:nowrap}}
+@media(max-width:1000px){.review-photo-topics.review-related-topics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.review-photo-topics.review-related-topics{grid-template-columns:1fr}.back-to-top{right:12px;bottom:12px}.review-photo-topics .topic-copy{padding:24px}.home-consultation .video-caption{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.reveal-heading{opacity:1;transform:none;transition:none}}
+
+.process-layout>.center-action{grid-column:1 / -1;margin-top:0}
+
+.real-reference-card>.reference-card-contain{object-fit:contain;object-position:center;background:var(--paper)}
+
+.footer-top>a:last-child{text-transform:uppercase}.review-photo-topics .topic-copy>p{margin-bottom:24px}.review-photo-topics .topic .topic-copy>.text-link{margin-top:auto}

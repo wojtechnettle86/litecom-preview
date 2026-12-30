@@ -35,3 +35,10 @@ Oprava vizuální shody HP: původní Nunito je přiložené lokálně (assets/f
 
 
 Podstránky a fotografie: doplněné motivy mapy 04 pro Jak pracujeme (074), Blog (072), prodejní test (099), finanční test (075) a obecnou šablonu workshopu (033/064/071). Hlavní služby, diagnostika a komunikační trénink mají předepsaný hlavní snímek vedle souvisejícího copy v původním about-grid; další obsah členěný podle schválených nadpisů do původních two-column sekcí. Testové fotografie jsou pod vstupním CTA a nezdržují začátek testu. Žádné nové termíny workshopu ani vymyšlené klientské fotografie.
+
+
+## Schválené připomínky k v01
+
+Následné připomínky z dokumentu Web litecom-pripominky-k-v01.docx uživatel výslovně schválil k zapracování a zveřejnění na stejném testovacím odkazu. V dotčených částech nahrazují starší podobu návrhu: velká písmena a odstranění šipek v tlačítkách, hierarchie CTA s okrajem, sticky hlavička, podmenu aktuální oblasti, návrat nahoru, animace hlavních HP nadpisů, obrázkové karty, větší videa a konzultační blok na modrém fotografickém podkladu. Čtyři hlavní služby používají novou zadanou skladbu s jednou případovou sekcí a třemi ostatními oblastmi před newsletterem.
+
+Přesný kontrolní seznam všech bodů: review/PRIPOMINKY_V01.md. Oba dříve chybějící obrazové podklady referencí jsou převzaté z konkrétních původních případových studií Litecomu; Pavel Pinter je doložen obrazem vozidla TANKER, nikoli odhadnutým portrétem. Zdrojový manifest: review/reference-photo-sources.json. Produkční formuláře a původní klientská schválení zůstávají oddělené od této revize vzhledu.
