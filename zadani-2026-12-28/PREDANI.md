@@ -18,7 +18,7 @@ Zapojené jsou schválené routy a copy, osm testových vstupů s původními do
 
 ## Ověření
 
-`npm.cmd test` používá místní Playwright a oddělený server na portu 4187. Sada obsahuje 15 scénářů: původní CSS a computed styles; všech 28 rout na 360/390/768/1280/1440 px; devět bloků a A/B; struktura původních podstránek; navigace a klávesnice; kontaktní alternativy a dvojklik; téma/UTM a historie; reference a osm testových cílů; oddělený trénink/newsletter; ID fotografií a průhlednost; metadata/přehrávání/přetáčení/titulky všech čtyř videí; chybový stav; byte ranges; interní odkazy/kotvy; pomalejší mobilní připojení.
+`npm.cmd test` používá místní Playwright a oddělený server na portu 4187. Sada obsahuje 17 scénářů včetně geometrie HP karet a návaznosti videí: původní CSS a computed styles; všech 28 rout na 360/390/768/1280/1440 px; devět bloků a A/B; struktura původních podstránek; navigace a klávesnice; kontaktní alternativy a dvojklik; téma/UTM a historie; reference a osm testových cílů; oddělený trénink/newsletter; ID fotografií a průhlednost; metadata/přehrávání/přetáčení/titulky všech čtyř videí; chybový stav; byte ranges; interní odkazy/kotvy; pomalejší mobilní připojení.
 
 Sada neodesílá produkční formuláře a netvrdí, že ověřila doručení e-mailů nebo obchodních leadů. Externí font je pro srovnávací test vypnutý pro obě verze stejně. Finální snímky vytváří `tools/capture-live.cjs` proti skutečnému náhledu s načteným původním písmem.
 
@@ -34,8 +34,11 @@ Výsledek posledního dokončeného běhu je uvedený v `review/OVERENI.md`.
 
 ## Otevřené před produkcí
 
-Potvrdit hero A/B, mediální práva, tým/kontakty/statistiky/reference, podmínky konzultace a diagnostiky, tréninkový termín a nabídku, právní informace, endpointy a příjemce, doručení výsledků a přehledu 15 chyb. Titulky mají zatím dodaný automatický přepis. Záznam tréninku není dodaný; zatím je povolený označený náhled ze skutečných fotografií s odkazem na původní web.
+Potvrdit hero A/B, mediální práva, tým/kontakty/statistiky/reference, podmínky konzultace a diagnostiky, tréninkový termín a nabídku, právní informace, endpointy a příjemce, doručení výsledků a přehledu 15 chyb. Titulky jsou rozdělené do nejvýše dvou řádků po 42 znacích; časování čtyř hlavních videí je podložené nezávislým lokálním přepisem. Finální lidský poslech a schválení zůstávají otevřené. Záznam tréninku není dodaný; zatím je povolený označený náhled ze skutečných fotografií s odkazem na původní web.
 
 Termín je z jediného konfiguračního místa v handover-runtime.js jako nepotvrzený. Nevytváří se rezervace neexistujícího workshopu. Formuláře i newsletter jsou výslovně testovací; debug pouze v paměti bez kontaktů, odpovědí a skóre. Události reálného přijetí leadu a dokončení externích testů se nepředstírají.
 
-Větev a preview jsou lokální. Na GitHub se nic nepushovalo. Produkční web, kampaně, měření ani přesměrování se neměnily.
+Samostatný náhled je zveřejněný na https://wojtechnettle86.github.io/litecom-preview/zadani-2026-12-28/ . Produkční web, kampaně, měření ani přesměrování se neměnily.
+
+
+Aktualizace HP: sjednocená výška a zarovnání referencí, nadpisy a texty problémových karet od horního okraje, původní komponenty pro video a text. Původní tři CSS zůstávají shodné; samotná shoda CSS není důkazem shodného rozložení. Odkazy formulářů a patičky vedou na https://www.litecom.cz/cs/ochrana-osobnich-udaju-gdpr . Přehled technické kontroly titulků: review/caption-check.json.

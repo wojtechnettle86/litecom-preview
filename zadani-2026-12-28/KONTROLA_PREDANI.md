@@ -41,8 +41,11 @@ Vyplnění podle oddílů A–E původního `06_kontrola_pred_predanim.md`. Zatr
 - [x] Relevantní title/description a jedno H1 na každé routě, ovládaní menu a videa z klávesnice, responzivní kontrola a prokliky bez lokálních 404.
 - [x] Připravená mapa budoucích produkčních cest `review/mapa-migrace.csv` podle dodaného souboru 05. Přesměrování nejsou nasazená; staré testy, reference, blog i kampaň zůstaly beze změny.
 - [x] Lokální preview, A/B odkazy, přehled všech stránek, desktopové a mobilní snímky, průvodce prezentací a tento vyplněný seznam.
-- [ ] Veřejný preview hosting není nasazený. Místní adresa funguje jen na tomto počítači; pro předání je připravený přenosný balíček s místním serverem.
+- [x] Samostatný veřejný náhled na GitHub Pages v podadresáři zadani-2026-12-28; také přenosný balíček s místním serverem.
 
 ## E. Klientská rozhodnutí
 
 Otevřené body z původního zadání zůstávají otevřené: hero A/B, vizuály/práva/tým, obchodní podmínky konzultace a diagnostiky, statistiky a reference, termín a nabídka tréninku, právní informace a režim údajů, endpointy/doručení, hosting a produkční aktivace. Podrobně jsou vypsané v `PREZENTACE.md`.
+
+
+Aktualizace HP: sjednocená výška a zarovnání referencí, nadpisy a texty problémových karet od horního okraje, původní komponenty pro video a text. Původní tři CSS zůstávají shodné; samotná shoda CSS není důkazem shodného rozložení. Odkazy formulářů a patičky vedou na https://www.litecom.cz/cs/ochrana-osobnich-udaju-gdpr . Přehled technické kontroly titulků: review/caption-check.json.

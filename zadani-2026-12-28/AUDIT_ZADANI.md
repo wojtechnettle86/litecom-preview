@@ -21,8 +21,11 @@ Aktualizováno po doplnění místních podkladů 29. 12. 2026. Nedostatky dří
 | Titulky | Dodané automatické VTT připojené; technické načtení ověřené. | Jazyková kontrola proti zvuku, zejména jména/čísla. |
 | Práva, fotografie a tým | Dodané originály a původní ověřená přiřazení pěti osob; žádná nová identifikace podle tváře. | Klient potvrdí aktuálnost a práva před produkcí. |
 | Tréninkový termín a nabídka | Formulář nezávazného zájmu; nepotvrzený termín není vydávaný za otevřenou rezervaci. | Potvrdit 15.–18. 3. 2027, Santon Brno, cenu, kapacitu, program a podmínky. |
-| Právní texty a skutečné doručení | Výslovný testovací režim, kontakt k ochraně údajů. | Schválený právní text, endpointy, příjemci a testovací režim integrací. |
+| Právní texty a skutečné doručení | Výslovný testovací režim, odkaz na existující oficiální zásady GDPR Litecomu. | Schválený právní text, endpointy, příjemci a testovací režim integrací. |
 | Testy a přehled 15 chyb | Správné původní dotazníky a jejich skutečná logika; lokální stránka oznamuje přechod. | Před reklamou schválený průchod včetně výsledku/kontaktu a skutečného doručení e-mailu. Produkční formuláře se neodesílaly. |
 | Hosting a migrace | Místní server s podporou video byte ranges, ZIP a mapa URL. | Veřejné preview, firemní hosting videí, schválené produkční přesměrování a měření. |
 
 Výsledek: prezentovat lze hotovou testovací realizaci a odděleně rozhodnout o výše uvedených klientských bodech. Nelze ji označit za schválenou a aktivovanou produkci. Podrobné ověřené body jsou v KONTROLA_PREDANI.md.
+
+
+Aktualizace HP: sjednocená výška a zarovnání referencí, nadpisy a texty problémových karet od horního okraje, původní komponenty pro video a text. Původní tři CSS zůstávají shodné; samotná shoda CSS není důkazem shodného rozložení. Odkazy formulářů a patičky vedou na https://www.litecom.cz/cs/ochrana-osobnich-udaju-gdpr . Přehled technické kontroly titulků: review/caption-check.json.

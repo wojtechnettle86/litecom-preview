@@ -22,3 +22,6 @@ Spusťte `SPUSTIT-NAHLED.cmd` v hlavní složce projektu. Otevřete http://127.0
 - Schválení budoucího hostingu videí, produkční migrace a měření. Veřejné preview se zatím nenasazovalo.
 
 Podrobnosti: `KONTROLA_PREDANI.md`, `AUDIT_ZADANI.md`, `PREDANI.md`. Produkční web ani kampaně se neměnily. Původní tři styly jsou beze změny; fotografie a obsah jsou doplněné podle zadání.
+
+
+Aktualizace HP: sjednocená výška a zarovnání referencí, nadpisy a texty problémových karet od horního okraje, původní komponenty pro video a text. Původní tři CSS zůstávají shodné; samotná shoda CSS není důkazem shodného rozložení. Odkazy formulářů a patičky vedou na https://www.litecom.cz/cs/ochrana-osobnich-udaju-gdpr . Přehled technické kontroly titulků: review/caption-check.json.
