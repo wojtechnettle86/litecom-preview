@@ -79,6 +79,26 @@
     "height": 4335,
     "transparent": false
   },
+  "jak-pracujeme": {
+    "id": 74,
+    "source": "Flipchart Pepa/litecom flipchart pepa renei_3.jpg",
+    "available": true,
+    "sourceBytes": 11830489,
+    "matchesManifestBytes": true,
+    "width": 7008,
+    "height": 4672,
+    "transparent": false
+  },
+  "blog": {
+    "id": 72,
+    "source": "Flipchart Pepa/litecom flipchart pepa renei_1.jpg",
+    "available": true,
+    "sourceBytes": 14319574,
+    "matchesManifestBytes": true,
+    "width": 7008,
+    "height": 4672,
+    "transparent": false
+  },
   "diagnostika": {
     "id": 77,
     "source": "Kancelář/litecom kancelar renei_11.jpg",
