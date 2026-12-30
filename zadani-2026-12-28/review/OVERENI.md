@@ -1,8 +1,6 @@
 # Výsledek ověření
 
-Poslední kompletní běh `npm.cmd test`: **15 scénářů prošlo, 0 selhalo, 0 přeskočeno** (1,9 minuty). Běh 29. 12. 2026 po doplnění všech čtyř hlavních videí a všech fotografií tréninkové galerie.
-
-Po závěrečném doplnění přesného znění tří konzultačních vět a nadpisu čtyř kroků prošlo také všech **6 dotčených kontrol** (1,1 minuty): všechny routy a rozlišení, fotografie, videa, kontextové odkazy, původní typografie a původní struktury stránek. Následně bylo obnoveno osm dotčených snímků se šesti načtenými řezy původního písma.
+Poslední kompletní běh `npm.cmd test`: **17 scénářů prošlo, 0 selhalo, 0 přeskočeno** (37,7 sekundy). Ověřeno po opravě skladby HP a titulků. Nové geometrické kontroly porovnávají zarovnání nadpisů, obrazových ploch, CTA a spodních okrajů karet na 1440/1280/768/390 px. Obnoveno všech 58 snímků s načteným původním písmem.
 
 - 28 rout na 1440/1280/768/390/360 px: jedno H1, žádné interní značky copy, všechny vložené obrázky dekódovatelné a bez vodorovného přetékání.
 - Původní tři CSS bajtově shodné s GitHub základem. Vypočtená typografie, tlačítka, testové karty a newsletter odpovídají původní verzi na desktopu i mobilu. Stávající podstránky mají zachované původní sloupce a komponenty; zdroje fotografií odpovídají mapě zadání.
@@ -16,3 +14,5 @@ Po závěrečném doplnění přesného znění tří konzultačních vět a nad
 Srovnávací automatické testy blokují externí Google Fonts pro obě porovnávané verze stejně. Samostatné finální snímky v `screenshots/` pořizuje skutečný místní náhled s načteným původním písmem; 58 souborů pokrývá obě hero varianty i každou routu na desktopu a mobilu.
 
 Ověření se týká testovací implementace. Nezahrnuje produkční odeslání, skutečné doručení e-mailu, odbornou/jazykovou kontrolu titulků, souhlasy k médiím ani potvrzení termínů a obchodních podmínek. Tyto body zůstávají uvedené v kontrolním seznamu.
+
+Titulky: nejvýše 2 řádky, nejvýše 42 znaků na řádek, nejdelší úsek 7,76 s; časové kotvy nezávislého lokálního rozpoznání řeči pro čtyři aktivní videa. Přepis zdroje zachován s opravou názvu Litecom a idiomu pokus–omyl. Automatická shoda slov 84,6–91,2 % není měřítkem jazykové správnosti. Finální poslech člověkem zůstává otevřený.

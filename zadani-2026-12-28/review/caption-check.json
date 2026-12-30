@@ -1,0 +1,53 @@
+{
+  "method": "Supplied text reflowed using independent faster-whisper-small word timing anchors; unmatched words interpolated within supplied cue boundaries. Human listening and approval remain pending.",
+  "files": [
+    {
+      "file": "01_jak_pracujeme.vtt",
+      "cues": 76,
+      "maxLines": 2,
+      "maxLineChars": 42,
+      "maxSeconds": 7.26,
+      "matchedWordsPercent": 84.6
+    },
+    {
+      "file": "02_uvodni_sluzba.vtt",
+      "cues": 22,
+      "maxLines": 2,
+      "maxLineChars": 42,
+      "maxSeconds": 7.19,
+      "matchedWordsPercent": 87.4
+    },
+    {
+      "file": "03_pepa_pribeh.vtt",
+      "cues": 32,
+      "maxLines": 2,
+      "maxLineChars": 42,
+      "maxSeconds": 7.76,
+      "matchedWordsPercent": 91.2
+    },
+    {
+      "file": "04_ucely_litecomu.vtt",
+      "cues": 92,
+      "maxLines": 2,
+      "maxLineChars": 42,
+      "maxSeconds": 7.2,
+      "matchedWordsPercent": 87.2
+    },
+    {
+      "file": "05_testy.vtt",
+      "cues": 26,
+      "maxLines": 2,
+      "maxLineChars": 42,
+      "maxSeconds": 6.048,
+      "matchedWordsPercent": null
+    },
+    {
+      "file": "06_testy_2.vtt",
+      "cues": 27,
+      "maxLines": 2,
+      "maxLineChars": 42,
+      "maxSeconds": 6.431,
+      "matchedWordsPercent": null
+    }
+  ]
+}
